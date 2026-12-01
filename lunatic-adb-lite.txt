@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: lunatic-adb-lite
-! Version: 2026-11-30 17:20:00
-! Total count: 202102
+! Version: 2026-12-01 11:26:15
+! Total count: 202116
 ! Description: 自用
 ! Repository: https://github.com/Sakyvo/lunatic-adb
 ! Homepage: https://github.com/Sakyvo/lunatic-adb
 ! Expires: 12 hours
 
-! >>>>>> main · 113946 <<<<<<
+! >>>>>> main · 113951 <<<<<<
 ###ADbox
 ###ADtip
 ###Ad-Container
@@ -7344,7 +7344,6 @@ $websocket,domain=wap.yushuwu.cloud
 -1080x180-
 -120-600.
 -120_600_
--120x600-
 -120x600-$image,subdocument
 -120x600.
 -120x600_
@@ -17548,6 +17547,7 @@ amic.ru##section[style="height: 300px;"]
 amigosporn.com##.pm-banner
 amigosporn.com,amg.upns.live##iframe[style*="bottom: 70px; z-index: 5;"]
 amindebi.ge,amindi.org##.cat-link
+amj30.com##.amj-ad-slot
 amoyshare.com##.section-one-content > .mobile-right
 amp-cnn-com.cdn.ampproject.org##.livestory-ad-wrapper
 amp-focus-de.cdn.ampproject.org##[height="500"][width="500"]
@@ -55779,6 +55779,8 @@ zzzyk.com###Tinfo
 ||dakawm.cc^
 ||dakotasmouill.cyou^
 ||dal9hkyfi0m0n.cloudfront.net^
+||dalao.net/ggcj/ads.
+||dalao.net/lunbo/lbgj.
 ||dalecta.com^
 ||daleelerah.info
 ||daleelerah.info^
@@ -56207,6 +56209,7 @@ zzzyk.com###Tinfo
 ||ddhwxwi6h.com^
 ||ddissezttnheq.space^
 ||ddixmmrtixxso.site^
+||ddjzis.cn/sdk.min.js$third-party
 ||ddkabndybzuze.online^
 ||ddkwzfhfqfuxb.site^
 ||ddlh1467paih3.cloudfront.net^
@@ -68026,6 +68029,7 @@ zzzyk.com###Tinfo
 ||hh.jiankang.com^
 ||hh010.com/static/image/fff/
 ||hh0212.cc^
+||hh0vv1yh7i.com^
 ||hh6820123.com^
 ||hh788.com^
 ||hh9uv6tq.com^
@@ -105914,6 +105918,7 @@ zzzyk.com###Tinfo
 ||vpsgu.cn^
 ||vpsvxhdzxnahs.website^
 ||vptbn.com^
+||vptosc3zro.com^
 ||vptz1*.xyz/1*.html$~third-party
 ||vpubmi.com^
 ||vpuonpcwtjgwe.online^
@@ -118389,7 +118394,7 @@ zuuk.org###fl10
 ~telephony.yandex.ru,yandex.by,yandex.fr,yandex.kz,yandex.ru,yandex.ua,yandex.uz##[class*="mg-grid__"]>div[class*=_status_success]
 ! >>>>>> meta 结束 <<<<<<
 
-! >>>>>> privacy · 53369 <<<<<<
+! >>>>>> privacy · 53372 <<<<<<
 ###cxense-recs-in-article
 ##.embed-responsive-trendmd
 $third-party,xmlhttprequest,domain=opensubtitles.org
@@ -137528,6 +137533,8 @@ omni.soundestlink.com$image
 ||eresmas.net^$third-party
 ||ergrbp.hobidunya.com^
 ||ericdraken.com/a/$script
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||ermiph.petermanningnyc.com^
 ||eroar.lionsclubs.org^
 ||eropuru.com/plugin/tracking/
@@ -167075,6 +167082,7 @@ omni.soundestlink.com$image
 ||tracking.wao.ne.jp^
 ||tracking.waterfrontmedia.com^
 ||tracking.webtradecenter.com^
+||tracking.wellhub.com^
 ||tracking.wettfreunde.net^
 ||tracking.winecoolerdirect.com^
 ||tracking.wisepops.com^
@@ -172746,7 +172754,7 @@ zx.sina.cn##.hotRank_icon.fl_suspension_template
 ||validate.onecount.net/onecount/api/public^
 ! >>>>>> login 结束 <<<<<<
 
-! >>>>>> cookie · 21214 <<<<<<
+! >>>>>> cookie · 21220 <<<<<<
 ###Ad2
 ###AdText
 ###Ad_Top
@@ -175220,6 +175228,7 @@ zx.sina.cn##.hotRank_icon.fl_suspension_template
 /.s/src/282bde48fz.js
 /.s/src/5bs387qwpyw73.js
 /.s/src/a3gj754wp9t73.js
+/.s/src/adv_scripts/*
 /.s/src/aw3bg1vw57wwpi.js
 /.s/src/crit_image.js
 //oyy.ru^$third-party
@@ -177381,6 +177390,7 @@ zx.sina.cn##.hotRank_icon.fl_suspension_template
 @@||mgr.consensu.org^$domain=blic.rs
 @@||mightynetworks.com/vite/assets/cookieConsent-$domain=artland.mn.co
 @@||mirrorlessrumors.com/wp-content/plugins/ginger/front/js/cookies-enabler.min.js
+@@||ms-aktuell.de/wp-content/*/borlabs-cookie
 @@||msec.it/blog/wp-content/plugins/creare-eu-cookie-law-banner/js/eu-cookie-law.js
 @@||mvastorage.microsoft.com/public/scripts/cookieConsent-*.js
 @@||my.minecraft.net/static/site/minecraft/privacy^
@@ -179206,7 +179216,6 @@ bis.gov.lv#@##cookie_warning
 bischoff-verlag.de###fbpixelNote
 bistum-muenster.de,vitos.de##.cc-tool
 bisu.com.tr##footer ~ #toast
-bit-flows.com###cookieConsentWrapper
 bitbucket.org,msn.com##.optanon-alert-box-wrapper
 bitburger-braugruppe.de#@##cookie-accept
 bitburger-braugruppe.de#@##cookie-layer
@@ -179912,6 +179921,7 @@ chomikuj.pl##div[id^="acceptChomikujTerms"]
 chongluadao.vn##._banner_1mcvy_1
 christianbook.com#@##cookie-consent
 christianbook.com#@##cookie-content
+christmaslightsetc.com###privacy-consent-bar
 chromeactions.com##footer > div > div
 chromeenterprise.google##.ce-cookie-banner
 chroniclelive.co.uk,mirror.co.uk##.mod-cookiepolicy
@@ -180699,7 +180709,6 @@ dizilah.com###cookie__bar
 dizioneri.com,samokat.ru,alfazdrav.ru###modalcookie
 dji.com###cookie-tip
 dkc.ru##.alert-policy
-dkc.ru,biblioteki.org,ekw.ms.gov.pl,haybcoffee.pl,axelhotels.com,metropolia-torunska.pl,fillo.com.tr,dalli-service.com,testery-perfum.pl,bradescard.com.br,etempmail.com,vizjer.com,redshieldvpn.org,e-sans.com.tr,mori.film,jopdf.com,wkd-sppw.eu,megateh.eu,shemale.pub,hsn-tsn.de,myglo.com.ua,bo3.gg,speeddate.it,woodworkforinventor.com,maanimo.ua,namikoi.com,cvv.org.br,puttycolors.com,wokal.studio,tdk.com,globalpetrolprices.com,szukam-inwestora.com,hgspot.hr,drv.hu,genesis-zone.com,carlossainz.es,lordicon.com,farmako.net,theglobaleconomy.com,fakings.com,seg-social.gob.es,icu.ua,playretrogames.net,forum.selur.net,electronicfirst.com,jcarlosroldan.com,hostico.ro,filman.cc,mycoding.id,pixers.*,mapp.com,haylem.ca,bazar.club,79element.pl,apart.pl,gaygo.tv,activobank.pt,bagatela.pl,visitkrk.com,iparts.pl,beltorgi.by,tion.ru,penny-arcade.com,zaluknij.cc,tranny.one,krakow.pl,ispsystem.ru,hdmecze.com,polskiprzemysl.com.pl,oley.com,rncb.ru,iplogger.org,ekino.sx,ekino.ws,muzo.fm,samcook.eu,tellows.it,banco.bradesco,yesvids.com,holaporno.xxx,ah-me.com,istanbulhomes.com,bursahomes.com,antalyahomes.com,spainhomes.com,bta.bg,rockserwis.fm,support.tonies.com,walbrzych24.com,mosir.sosnowiec.pl,pwsz-ns.edu.pl,cybusinessonline.co.uk,secure.ybonline.co.uk,secure.cbonline.co.uk,postnauka.ru,emiko.de,dachbaustoffe.de,kj.de,cyfrowe.pl,ezzocard.com,sunporno.com,banker.ua,any.run,advancedinstaller.com,aztecapornohd.xxx,teatroporno.com,elmundoporno.com,eporner.com,mitino-center.ru,polenghi.com.br,magnadijital.com.tr,touchvpn.net,postnauka.ru,sync.me,tellows.de,lot.com,essenjet.com,eurowag.com,inmotionhosting.com,private.com,cad-computer.de,ravenol.de,secureage.com,gogalaxy.com,windworld.org,boettcher-fahrraeder.de,redshieldvpn.com,educalingo.com,theodora.com,windtre.it,radiocaroline.co.uk###cookies
 dkms.org.uk,dkms.de#@#.cookie-banner:not(body):not(html)
 dks.com.ua##.module-style:has(.adsbygoogle)
 dks.com.ua##.module-style:has(.adsbyyottos)
@@ -180859,6 +180868,7 @@ drogerium.pl##body > #layout_base_main style + div[class][id]:has(> div > div > 
 drogerium.pl##body > div[id][class]:has(> div > div > div > a#postpone-targeting-disclaimer-button)
 drogi.gddkia.gov.pl###c_popek
 drohnen.de#@##cookie-law-info-bar
+droix.net##section[data-consent-banner]
 drony.gov.pl##dtm-ui-cookies-popup
 dropbox.com###ccpa_consent_banner
 dropbox.com##.ccpa-iframe-portal
@@ -180951,7 +180961,6 @@ eastnews.pl###cookie-frame
 easy-peasy.ai###__next > .fixed.m-4.max-w-md.rounded-lg.bg-gray-100
 easy-prace.cz##.CookiesPopup
 easycosmetic.de##.cookies-consent-container
-easydmarc.com,buzztvdirect.com,vpslayer.net,bakiciburada.com,bitstru.com,ncfu.ru,officialworms.com,pan.dev,sbm-rail.com,walbrzyszek.com,grabrfi.com,setlgroup.ru,antalyakorfez.com,tvlaint.com,donatov.net,kursiv.media,peepshow.com,dobrosvyaz.com,rentalstudio-toki.com,jelonka.com,esim.io,lineup11.net,steps.app,irisohyama.co.jp,amateure-treffen.com,medikom.ua,atso.org.tr,kastamonu.edu.tr,denizpay.com,spbsez.ru,acnturk.com.tr,buzzspot.net,gazetegercek.com.tr,priem.menu,sinparty.com,akillibiletim.com,create2-3-1.jp,settsu-inc.com,okayama-u.ac.jp,duhuliye.com,colbase.nich.go.jp,freepdfconvert.com,3delite.hu,red-gate.com,labellemontagne.com,princess-kyoto.co.jp,13.231.85.245,positivegroup.org,robo-cube.com,kubotaap.com,vandalspirit.tokyo,mvv-creator-pro.com,clanx.ai,mkw-ss.com,obiho.com,miyazakicarferry.com,uwajima.org,weekly-monthly.net,protopixel.io,cotogoto.ai,itabashi-hasunishi.com,shotoku.tv,aircon-cleaning.idemitsu.com,mukonoso-shihoshoshi.com,wao-archi.com,zoon.ru,road2west.gr,laptoparena.net,teamxlink.co.uk,gameflip.com,mahfda.com,dexterdaily.com,jackbox.tv,kia-dacar.ru,htc.com,link.me,faberlic.com,asepta.ru,kanazawalabo.net,osintbay.com,cedarus.io,miuithemez.com,animaapp.com,trodo.com,trodo.de,grandoptical.cz,ssb.ee,doj.me,colamyhome.eu,webhallen.com,cloudxpe.com,openeyesfund.com,lordgun.com,inwild.com,runkd.com,yokohamajapan.com,noor-book.com,impactoespananoticias.com,fxpro.*,cart.hostinger.com,hogskolanigavle.varbi.com,manual.canon,kia.ru,chiba-tv.com,ftm.nl,radios.co.at,radiosdepuertorico.com,jamaicaradio.net,radios.com.sv,radios.hn,radios.com.pa,radiosaovivo.net,radios.com.bo,radioarg.com,radios.com.co,radios.com.ec,emisoras.com.py,radios.com.pe,surinaamseradio.com,radios.com.uy,radio.co.ve,radiolisten.de,raadiod.com,emisora.org.es,radiofona.com.gr,radios.hr,ieradio.org,latvijasradio.com,radios.lu,radijas.org,radiohallgatas.hu,nederlandseradio.nl,nettradionorge.com,onlineradio.pl,radioonline.com.pt,radiosonline.ch,radiostanice.rs,nettiradiot.org,radio.org.se,internetradiouk.com,bg-radio.org,radio.pp.ru,radio.co.cm,radio.cd,radio.co.ci,radio.com.gh,radio.mg,radio.co.ma,egyptradio.net,radio.org.ng,radio.sn,radiosa.org,radiotunisienne.org,radio.co.ug,radios.hk,onlineradios.in,radioonline.co.id,radioonline.my,radionp.com,radio.net.pk,radio.org.ph,radiosingapore.org,radio.com.lk,vietnamradio.org,radios.org.il,radioth.net,zhibo.fm,radioau.net,radio.org.nz,emisoras.com.gt,radio.org.ro,siradio.si,ceskaradiaonline.cz,ecouterradioenligne.com,radiosonline.be,radios.co.ni,radioalgerie.eu,radios.co.cr,radio.or.ke,radios.tw,radioonline.kr,radio-bd.com,radios.com.do,trinidadradiostations.net,emisora.cl,radio.ht,radio.co.dk,emisoras.com.mx,instant.audio,radiosdecuba.com,consenthub.utiq.com,sketchup.com,bitstamp.net,hesburger.*,znews.vn,amomeupet.org,egrp365.ru,sqlservercentral.com,saneibd.com,edukasicampus.net,0patch.com,pvpoke-re.com,radioua.net,greenday.com,linuc.org,clicsante.ca,israelnationalnews.com,serpstat.com,pandavpnpro.com,freeyourmusic.com,x5.ru,adshnk.com,parkernathan.com,pastelink.net,dictum.com,tamtam.chat,881903.com,olyrix.com,asm.org,socialcomics.com.br,ascoltareradio.com,storececotec.it,geeksforgeeks.org,dauc.cz,heidisql.com,sueddeutsche.de,plex.tv,tmohentai.com,gorsovet.com.ua,higonavi.net,shizuoka-navichi.net,nagasaki-yokanavi.net,fukulabo.net,gifucomi.net,gunlabo.net,sanlabo.net,shonan-navi.net,kagobura.net,kochidon.net,privmx.com,nnscan.com##.cookie-consent
 easyeda.com##.priv-tips
 easyhits4u.com,reji.me##.cookies-warn
 easyjet.com,experianidentityservice.co.uk,experian.co.uk,postoffice.co.uk###ensBannerBG
@@ -180985,6 +180994,7 @@ ec.europa.eu###cookie-law-consent
 ecanta.com.tr##.kvkpolicy
 ecdc.europa.eu###cckBanner
 echinacities.com##.bottomPrivacyAll
+echogorzowa.pl,tokyo-city.ru##body > div[id^="cookies"]
 echowarszawy.pl,wejherowski24.pl,jeleniagoraonline.pl,wiadomosciolsztyn.pl,faktykrakowa.pl,kobe-u.ac.jp,it-and-security.pl,pkgs.org###consent-notice
 eclat.hpplus.jp##.c-cookie-inquiry
 ecmsglobal.com##.firstTimeTip
@@ -183736,6 +183746,7 @@ kefirgames.helpshift.com,vizor.helpshift.com,roviosupport.helpshift.com,embark-s
 kehrbaer.de,plusline.net,hermoney.de,oercamp.de##.pixelmate-wrapper-bottom
 keil.com###privacymodule
 keisan.site##div[aria-label="Cookie Usage"]
+keisan.site##div[aria-label="关于Cookie的使用"]
 kejt.pl,radom24.pl##.ciasteczka-info
 kempinski.com###cookie-confirmation
 kenamobile.it#@##cookie-bar
@@ -183807,7 +183818,6 @@ kimovil.com##.code_cookies
 kind.com##.AP_mod-bm-cookies
 kinderleicht.berlin#@##cookie-law-info-bar
 kinetikwellbeing.com#@##cookie-law-info-bar
-kinetixxpolska.pl,redbox.pl,beiks.com.pl,e-rower.pl,avstore.pl,drogeria-ekologiczna.pl,strefamocy.pl##.x13eucookies__backdrop
 kingrinder.com,evokemotorcycles.com,realspeaker.net##.s-cookie-notification-bar
 kingscross.co.uk##.argent_cookies
 kingston.com##.nofication-widget
@@ -183918,6 +183928,7 @@ komersant.ua##a[href="https://week.proagroukraine.com/"]
 komersant.ua##a[href^="https://mrktng.mmr.ua/"]
 komilizeytinyagi.com.tr##.sm\:max-w-\[372px\].sm\:h-\[244px\].gap-y-3
 kommago.nl#@#.cookie-container
+kommersant.ru,easydmarc.com,buzztvdirect.com,vpslayer.net,bakiciburada.com,bitstru.com,ncfu.ru,officialworms.com,pan.dev,sbm-rail.com,walbrzyszek.com,grabrfi.com,setlgroup.ru,antalyakorfez.com,tvlaint.com,donatov.net,kursiv.media,peepshow.com,dobrosvyaz.com,rentalstudio-toki.com,jelonka.com,esim.io,lineup11.net,steps.app,irisohyama.co.jp,amateure-treffen.com,medikom.ua,atso.org.tr,kastamonu.edu.tr,denizpay.com,spbsez.ru,acnturk.com.tr,buzzspot.net,gazetegercek.com.tr,priem.menu,sinparty.com,akillibiletim.com,create2-3-1.jp,settsu-inc.com,okayama-u.ac.jp,duhuliye.com,colbase.nich.go.jp,freepdfconvert.com,3delite.hu,red-gate.com,labellemontagne.com,princess-kyoto.co.jp,13.231.85.245,positivegroup.org,robo-cube.com,kubotaap.com,vandalspirit.tokyo,mvv-creator-pro.com,clanx.ai,mkw-ss.com,obiho.com,miyazakicarferry.com,uwajima.org,weekly-monthly.net,protopixel.io,cotogoto.ai,itabashi-hasunishi.com,shotoku.tv,aircon-cleaning.idemitsu.com,mukonoso-shihoshoshi.com,wao-archi.com,zoon.ru,road2west.gr,laptoparena.net,teamxlink.co.uk,gameflip.com,mahfda.com,dexterdaily.com,jackbox.tv,kia-dacar.ru,htc.com,link.me,faberlic.com,asepta.ru,kanazawalabo.net,osintbay.com,cedarus.io,miuithemez.com,animaapp.com,trodo.com,trodo.de,grandoptical.cz,ssb.ee,doj.me,colamyhome.eu,webhallen.com,cloudxpe.com,openeyesfund.com,lordgun.com,inwild.com,runkd.com,yokohamajapan.com,noor-book.com,impactoespananoticias.com,fxpro.*,cart.hostinger.com,hogskolanigavle.varbi.com,manual.canon,kia.ru,chiba-tv.com,ftm.nl,radios.co.at,radiosdepuertorico.com,jamaicaradio.net,radios.com.sv,radios.hn,radios.com.pa,radiosaovivo.net,radios.com.bo,radioarg.com,radios.com.co,radios.com.ec,emisoras.com.py,radios.com.pe,surinaamseradio.com,radios.com.uy,radio.co.ve,radiolisten.de,raadiod.com,emisora.org.es,radiofona.com.gr,radios.hr,ieradio.org,latvijasradio.com,radios.lu,radijas.org,radiohallgatas.hu,nederlandseradio.nl,nettradionorge.com,onlineradio.pl,radioonline.com.pt,radiosonline.ch,radiostanice.rs,nettiradiot.org,radio.org.se,internetradiouk.com,bg-radio.org,radio.pp.ru,radio.co.cm,radio.cd,radio.co.ci,radio.com.gh,radio.mg,radio.co.ma,egyptradio.net,radio.org.ng,radio.sn,radiosa.org,radiotunisienne.org,radio.co.ug,radios.hk,onlineradios.in,radioonline.co.id,radioonline.my,radionp.com,radio.net.pk,radio.org.ph,radiosingapore.org,radio.com.lk,vietnamradio.org,radios.org.il,radioth.net,zhibo.fm,radioau.net,radio.org.nz,emisoras.com.gt,radio.org.ro,siradio.si,ceskaradiaonline.cz,ecouterradioenligne.com,radiosonline.be,radios.co.ni,radioalgerie.eu,radios.co.cr,radio.or.ke,radios.tw,radioonline.kr,radio-bd.com,radios.com.do,trinidadradiostations.net,emisora.cl,radio.ht,radio.co.dk,emisoras.com.mx,instant.audio,radiosdecuba.com,consenthub.utiq.com,sketchup.com,bitstamp.net,hesburger.*,znews.vn,amomeupet.org,egrp365.ru,sqlservercentral.com,saneibd.com,edukasicampus.net,0patch.com,pvpoke-re.com,radioua.net,greenday.com,linuc.org,clicsante.ca,israelnationalnews.com,serpstat.com,pandavpnpro.com,freeyourmusic.com,x5.ru,adshnk.com,parkernathan.com,pastelink.net,dictum.com,tamtam.chat,881903.com,olyrix.com,asm.org,socialcomics.com.br,ascoltareradio.com,storececotec.it,geeksforgeeks.org,dauc.cz,heidisql.com,sueddeutsche.de,plex.tv,tmohentai.com,gorsovet.com.ua,higonavi.net,shizuoka-navichi.net,nagasaki-yokanavi.net,fukulabo.net,gifucomi.net,gunlabo.net,sanlabo.net,shonan-navi.net,kagobura.net,kochidon.net,privmx.com,nnscan.com##.cookie-consent
 kommunarkashop.by,kommunarka.by##.cookies-start
 komoot.de###gdpr_banner_portal
 komoot.de##.css-t7ztk8
@@ -184444,6 +184455,7 @@ longines.ch,longines.com,longines.com.au,longines.com.tr,longines.de,longines.es
 longos.com##gg-cookies-consent-pop-up
 lookandlearn.com##div[aria-describedby="cookies"]
 lookmove.ch###app > div[class]:has(> span > a[href*="privacy"])
+loombard.pl,bit-flows.com###cookieConsentWrapper
 loopearplugs.com###gdpr-blocking-page-overlay
 loopearplugs.jp#@#.cc-floating
 loopearplugs.jp#@#.pd-cookie-banner-window
@@ -185254,6 +185266,7 @@ mresell.com.au###popup_wrapper
 mrfreemium.blogspot.com###ckBox
 mroauto.pl##.flex-cookies-statement
 mrskin.com##.cookie_usage
+ms-aktuell.de#@##BorlabsCookieBox
 ms-reptilien.de#@##cookie-consent
 ms-reptilien.de#@#.page-wrap--cookie-permission
 msdn.microsoft.com,technet.microsoft.com###ux-banner
@@ -185748,7 +185761,6 @@ novalnet.de###daextlwcnf-cookie-notice-container
 novapdf.com,real.com,backup4all.com###cookie-gdpr
 novaposhta.ua##.bg-link
 novaramedia.com###obligation-bar
-novascotia.ca,karieranabank.pl,jobs.adidas-group.com,careers.msxi.com,carlsberg.com,nbacareers.nba.com,humanitas.it,jobs.sap.com##.ukCookiePolicy
 novavax.com###block-privacypolicypopup
 novayagazeta.ee,novayagazeta.eu##._1iuln
 novayagazeta.eu##div[class^="CookiesInformer_box_"]
@@ -188795,7 +188807,6 @@ tass.ru##div[class^="CookieAcceptance_container"]
 taste-institute.com##app-pop-up-cookies
 tastecooking.com###prhglobalprivacy
 tastedive.com##.tk-Footer-cc
-tasteofhome.com,azul.com,singlestore.com,ngrok.com,priceline.com.au,tvland.com,tennischannel.com,thesportsmanchannel.com,poptv.com,outdoorchannel.com,logotv.com,cmt.com,ksbw.com,kmbc.com,mynbc5.com,koat.com,ketv.com,kcci.com,gulfcoastnewsnow.com,wapt.com,watch.dropout.tv,larsondoors.com,equifax.ca##.ketch-fixed
 tastetown.app,kijiji.ca##div[aria-label^="Cookies"]
 tata.com###popup-privacypolicy
 tatgida.com###topbar-hide
@@ -189042,6 +189053,7 @@ thegadgetflow.com##.gfl-widget-gdpr-wrap
 thegameawards.com##.cookies-pop-up
 thegreenlove.com#@#.cookie-alert
 theguardian.com##.site-message--cookies
+thehealthy.com,tasteofhome.com,azul.com,singlestore.com,ngrok.com,priceline.com.au,tvland.com,tennischannel.com,thesportsmanchannel.com,poptv.com,outdoorchannel.com,logotv.com,cmt.com,ksbw.com,kmbc.com,mynbc5.com,koat.com,ketv.com,kcci.com,gulfcoastnewsnow.com,wapt.com,watch.dropout.tv,larsondoors.com,equifax.ca##.ketch-fixed
 thehouseofportable.com,gls-group.eu###cookiePopup
 thehungryjpeg.com###stickyWarningCookiePolicy
 theifab.com###sticky-footer > div.bg-grayBlue.justify-between
@@ -189222,7 +189234,6 @@ tohurt.pl,kicksmaniac.com##.cookie-button
 tok-shop.hu#@#.cookie-alert
 tokeidb.jp##.bg-gray-900.z-50.text-white.p-4
 tokion.jp##.tkn-cookie-accept__area
-tokyo-city.ru##body > div[id^="cookies"]
 tokyo-walkingmap.metro.tokyo.lg.jp##.AppCookie
 tokyostarbank.co.jp###floatArea
 tokyuhotels.co.jp##.gdpr-float-banner
@@ -189279,6 +189290,7 @@ torcedores.com###navve-cookie-block
 torg-pc.ru,nhike.ru##.dyn_mp_jqm_frame
 torggler.com##.wf-cookie-consent
 tornosnews.gr,challenges.fr,news247.gr##.newsletter-form
+toronto.ca,novascotia.ca,karieranabank.pl,jobs.adidas-group.com,careers.msxi.com,carlsberg.com,nbacareers.nba.com,humanitas.it,jobs.sap.com##.ukCookiePolicy
 torpartynice.pl#@##cliSettingsPopup
 torpartynice.pl#@##cookie-law-info-bar
 torquemag.io,wpengine.com##.opt-in-modal
@@ -189455,6 +189467,7 @@ tuasaude.com##.consent-bar-wrapper
 tubator.com#@##player_ads_block
 tube8.com##.accept-cookies-wrapper
 tubelion.com###cookies-policy-block
+tuden.com,dkc.ru,biblioteki.org,ekw.ms.gov.pl,haybcoffee.pl,axelhotels.com,metropolia-torunska.pl,fillo.com.tr,dalli-service.com,testery-perfum.pl,bradescard.com.br,etempmail.com,vizjer.com,redshieldvpn.org,e-sans.com.tr,mori.film,jopdf.com,wkd-sppw.eu,megateh.eu,shemale.pub,hsn-tsn.de,myglo.com.ua,bo3.gg,speeddate.it,woodworkforinventor.com,maanimo.ua,namikoi.com,cvv.org.br,puttycolors.com,wokal.studio,tdk.com,globalpetrolprices.com,szukam-inwestora.com,hgspot.hr,drv.hu,genesis-zone.com,carlossainz.es,lordicon.com,farmako.net,theglobaleconomy.com,fakings.com,seg-social.gob.es,icu.ua,playretrogames.net,forum.selur.net,electronicfirst.com,jcarlosroldan.com,hostico.ro,filman.cc,mycoding.id,pixers.*,mapp.com,haylem.ca,bazar.club,79element.pl,apart.pl,gaygo.tv,activobank.pt,bagatela.pl,visitkrk.com,iparts.pl,beltorgi.by,tion.ru,penny-arcade.com,zaluknij.cc,tranny.one,krakow.pl,ispsystem.ru,hdmecze.com,polskiprzemysl.com.pl,oley.com,rncb.ru,iplogger.org,ekino.sx,ekino.ws,muzo.fm,samcook.eu,tellows.it,banco.bradesco,yesvids.com,holaporno.xxx,ah-me.com,istanbulhomes.com,bursahomes.com,antalyahomes.com,spainhomes.com,bta.bg,rockserwis.fm,support.tonies.com,walbrzych24.com,mosir.sosnowiec.pl,pwsz-ns.edu.pl,cybusinessonline.co.uk,secure.ybonline.co.uk,secure.cbonline.co.uk,postnauka.ru,emiko.de,dachbaustoffe.de,kj.de,cyfrowe.pl,ezzocard.com,sunporno.com,banker.ua,any.run,advancedinstaller.com,aztecapornohd.xxx,teatroporno.com,elmundoporno.com,eporner.com,mitino-center.ru,polenghi.com.br,magnadijital.com.tr,touchvpn.net,postnauka.ru,sync.me,tellows.de,lot.com,essenjet.com,eurowag.com,inmotionhosting.com,private.com,cad-computer.de,ravenol.de,secureage.com,gogalaxy.com,windworld.org,boettcher-fahrraeder.de,redshieldvpn.com,educalingo.com,theodora.com,windtre.it,radiocaroline.co.uk###cookies
 tudors.com##.cookietudors
 tudumnetflix.com.br##.cookies-auth
 tuev-nord.de##.c-cookiehint__wrapper
@@ -190595,6 +190608,7 @@ yahoo.com##.js-applet.windowshade .fixed-win.Px-10.Bd-1
 yaizakon.com.ua##.td-post-content > p:has(> ins.adsbygoogle)
 yale.com.tr###cookie-legal-notice
 yambaru-tour.net,sayo-kanko.jp,saitama-supportdesk.com,snowrich-tokamachi.com,stib.jp,minamiechizen.com,kumanokodo-iseji.jp,b-izu.com,izumi-navi.jp,hakobura.jp##.approval-required-fix-balloon
+yankeecandle.pl,aromatowo.pl,kinetixxpolska.pl,redbox.pl,beiks.com.pl,e-rower.pl,avstore.pl,drogeria-ekologiczna.pl,strefamocy.pl##.x13eucookies__backdrop
 yapikredi.com.tr###secondCookiModal
 yapikredi.com.tr##.cookie-icon
 yapikrediportfoy.com.tr,indiegala.com###cookie-policy-popup
