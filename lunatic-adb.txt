@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: lunatic-adb
-! Version: 2026-12-19 13:52:22
-! Total count: 797906
+! Version: 2026-12-20 01:25:27
+! Total count: 798021
 ! Description: 自用
 ! Repository: https://github.com/Sakyvo/lunatic-adb
 ! Homepage: https://github.com/Sakyvo/lunatic-adb
 ! Expires: 12 hours
 
-! >>>>>> main · 307435 <<<<<<
+! >>>>>> main · 307538 <<<<<<
 ###AC_ad
 ###AD_160
 ###AD_300
@@ -241,6 +241,7 @@
 ###\31 x1_container.float-banner-footer
 ###__ads_dp
 ###__long_gg_container
+###__nuxt img[decoding="async"][loading="eager"][src^="data"]
 ###_links > #links.row.no-gutters
 ###aabl-container
 ###aad-header-1
@@ -3654,6 +3655,7 @@
 ###lt-ad-radio
 ###m-banner-bannerAd
 ###magneturlpost + .movie + .movie[style="padding:12px; margin-top:15px"]
+###main #sad
 ###main > #top1.card.top1
 ###main > .nv-ad
 ###main-ad
@@ -19155,8 +19157,8 @@ $$div[style="display: none !important;"]:contains('ed2k://)
 $$div[style="display: none !important;"]:contains(return atob()
 $_,denyallow=addtoany.com|alicdn.com|b-cdn.net|blogger.com|bootstrapcdn.com|bunnycdn.ru|bytecdntp.com|cackle.me|capo6play.com|cdn.ampproject.org|cdn.staticfile.org|chatango.com|cloudflare.com|cloudflare.net|cloudflareinsights.com|code.iconify.design|disqus.com|disquscdn.com|dmca.com|doodcdn.io|ebacdn.com|facebook.net|fastcomments.com|fastly.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google-analytics.com|google.com|googleapis.com|googleoptimize.com|googletagmanager.com|gstatic.com|hcaptcha.com|highcharts.com|hwcdn.net|ilfcdn.li|imgsmail.ru|instagram.com|intensedebate.com|jpg5.su|jpg6.su|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|jwplayer.com|ko-fi.com|libs.baidu.com|linkvertise.com|media-imdb.com|mega.co.nz|mega.nz|plyr.io|rabbitstream.net|recaptcha.net|rsc.cdn77.org|sharecast.ws|sharethis.com|shrink.pe|statically.io|tailwindcss.com|tolstoycomments.com|tvableon.me|twimg.com|twitter.com|ulogin.ru|unpkg.com|userapi.com|utteranc.es|vidazoo.com|vixcloud.co|vk.com|vuukle.com|waust.at|workers.dev|wp.com|wsimg.com|x.com|yastatic.net|youtube.com|ytimg.com|zencdn.net,script,third-party,domain=3eyedraven.watch|5mio.org|anime-odcinki.pl|animeidhentai.com|fireflix.pages.dev|flixcdn.cyou|furry34.com|moviesapi.to|muchohentai.com|multishows.top|nhplayer.com|playapi.cyou|player.cinezo.live|pornxbit.com|redflix.ac|vidbolt.st|vidcore.io|vidly.pro|vidqueen.st|vidstuck.cc|vidy.st|willowmovies.com
 $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagmanager.com *.google.com *.gstatic.com www.google-analytics.com *.googleapis.com *.disqus.com *.disquscdn.com code.jquery.com *.cloudflare.com cdn.streamroot.io cdn.jsdelivr.net vjs.zencdn.net cache.hollywood.to static.hollywood.to,domain=stream1.me|streamz.cc,badfilter
-$csp=script-src 'self' * 'unsafe-inline',domain=13xsw.com|156xsbb.com|1ingatlan.net|1qxs.com|4hrz.net|56xiaoshuo.net|59xs.com|5book.cc|666biquge.com|69shumi.com|7zhens.com|8181zw.vip|aidu123.com|bbiquge.cc|beianxs.com|bijiyd.com|biqudd.com|biquge2345.com|biquge345.com|biqugeks.org|biqugen.com|biqugequ.org|biqul.com|biquluo.info|biquwx.cc|bisowu.net|bogeks.com|bowoxs.com|boxue8.cc|bqgh.com|bqug8.com|buhesw.com|caimozw.com|candoug.com|chahuax.com|cipubook.com|cuaizw.cc|cule9.com|dbrxs.org|dingdian911.com|diyibanzhu44444.com|efuxs.com|enbusw.com|erciyan.com|erzuwk.com|feiguaks.com|fxxs3.com|gaofuwu.org|genbiquge.com|girlsoncam.net|guashuge.com|guwoxs.com|hadu520.com|haduks.com|haduzw.com|haijiaobooksw.top|haitangsoshu.org|hanziwen.com|haxu8.com|heciwk.com|hshfm.com|hunshuge.com|i3book.com|iqmxs.cc|japonfilmleri.com|jinduxs.com|jinmusb.com|jiufuzw.com|jiutusw.com|jmshuwu.net|jpbqg7.com|jvbiquge.com|kaaiwk.com|kaixindu.net|kbook8.com|kunnu.com|ltbook.net|luenbook.cc|m.6666xsw.com|m.niupizhi.net|mafusw.com|maxshuku.com|meisibook.com|minaeast.net|modaoshu.com|mudanxs.com|mzbook.cc|nipubook.com|novelser.com|nuoshuge.com|oldtimeswx.org|piaotianxiaoshuo.com|pinshu.org|product44.com|pucixs.com|puquz.com|puyewk.com|quanbiqu.com|qubosw.com|quhesw.com|ququsk.cc|riquzw.com|ruyisw.com|scmmxs.com|shanhuxs.com|shuhaige.net|shukuge.com|shumi.la|shuying6.com|smsonline.cloud|snxsw.com|softtechsolution.org|sthuojia.net|taobiquge.com|tetservices.net|tuqisw.com|tvyun07.com|vipbiquge.com|waguwk.cc|wamuku.cc|wodexiaoshuoh.com|wuwusk.com|x33yq.org|xbiqige.cc|xddxsw.net|xiakezw.com|xianguke.net|xiexinde.net|xingksw.com|xueyisw.com|yawoxs.com|yemancomic.com|ygshu.com|yiyezao.com|ykxs.cc|yourbiquge.com|yswxs.com|yushuwu.cloud|zaaizw.com|zahubook.com|zk01.net|zlobin.net|zuizhong.net|zuxiku.com|zuye8.com|zyywenxue.com
-$csp=script-src 'self' * 'unsafe-inline',domain=156xsbb.com|ltbook.net|shuhaige.net|ygshu.com|kbook8.com|yemancomic.com|erciyan.com|feiguaks.com|iqmxs.cc|hshfm.com|xbiqige.cc|1qxs.com|xddxsw.net|bisowu.net|zyywenxue.com|xiakezw.com|biqul.com|biqugeks.org|shumi.la|59xs.com|biqugen.com|8181zw.vip|biqugequ.org|69shumi.com|fxxs3.com|efuxs.com|i3book.com|genbiquge.com|quanbiqu.com|pinshu.org|13xsw.com|bbiquge.cc|taobiquge.com|haijiaobooksw.top|zlobin.net|piaotianxiaoshuo.com|jvbiquge.com|vipbiquge.com|jpbqg7.com|zuizhong.net|oldtimeswx.org|5book.cc|softtechsolution.org|product44.com|snxsw.com|xiexinde.net|m.6666xsw.com|m.niupizhi.net|jmshuwu.net|wodexiaoshuoh.com|tetservices.net|haitangsoshu.org|4hrz.net|x33yq.org|56xiaoshuo.net|novelser.com|ykxs.cc|biqudd.com|diyibanzhu44444.com|dbrxs.org|kaixindu.net|1ingatlan.net|gaofuwu.org|yushuwu.cloud|yswxs.com|biquge2345.com|dingdian911.com|bqug8.com|xianguke.net|kunnu.com|yourbiquge.com|biquge345.com|666biquge.com|biquwx.cc|aidu123.com|biquluo.info|bqgh.com|maxshuku.com|shukuge.com|sthuojia.net|zk01.net
+$csp=script-src 'self' * 'unsafe-inline',domain=13xsw.com|156xsbb.com|1ingatlan.net|1qxs.com|4hrz.net|56shuku.net|56xiaoshuo.net|59xs.com|5book.cc|666biquge.com|69shumi.com|7zhens.com|8181zw.vip|aidu123.com|bbiquge.cc|beianxs.com|bijiyd.com|biqudd.com|biquge2345.com|biquge345.com|biqugeks.org|biqugen.com|biqugequ.org|biqul.com|biquluo.info|biquwx.cc|bisowu.net|bogeks.com|bowoxs.com|boxue8.cc|bqgh.com|bqug8.com|buhesw.com|caimozw.com|candoug.com|chahuax.com|cipubook.com|cuaizw.cc|cule9.com|dbrxs.org|dingdian911.com|diyibanzhu44444.com|efuxs.com|enbusw.com|erciyan.com|erzuwk.com|feiguaks.com|fxxs3.com|gaofuwu.org|genbiquge.com|girlsoncam.net|guashuge.com|guwoxs.com|hadu520.com|haduks.com|haduzw.com|haijiaobooksw.top|haitangsoshu.org|hanziwen.com|haxu8.com|heciwk.com|hshfm.com|hunshuge.com|i3book.com|iqmxs.cc|japonfilmleri.com|jinduxs.com|jinmusb.com|jiufuzw.com|jiutusw.com|jmshuwu.net|jpbqg7.com|jvbiquge.com|kaaiwk.com|kaixindu.net|kbook8.com|kunnu.com|ltbook.net|luenbook.cc|m.6666xsw.com|m.niupizhi.net|mafusw.com|maxshuku.com|meisibook.com|minaeast.net|modaoshu.com|mudanxs.com|mzbook.cc|nipubook.com|novelser.com|nuoshuge.com|oldtimeswx.org|piaotianxiaoshuo.com|pinshu.org|product44.com|pucixs.com|puquz.com|puyewk.com|quanbiqu.com|qubosw.com|quhesw.com|ququsk.cc|riquzw.com|ruyisw.com|scmmxs.com|shanhuxs.com|shuhaige.net|shukuge.com|shumi.la|shuying6.com|smsonline.cloud|snxsw.com|softtechsolution.org|sthuojia.net|taobiquge.com|tetservices.net|tuqisw.com|tvyun07.com|vipbiquge.com|waguwk.cc|wamuku.cc|wodexiaoshuoh.com|wuwusk.com|x33yq.org|xbiqige.cc|xddxsw.net|xiakezw.com|xianguke.net|xiexinde.net|xingksw.com|xueyisw.com|yawoxs.com|yemancomic.com|ygshu.com|yiyezao.com|ykxs.cc|yourbiquge.com|yswxs.com|yushuwu.cloud|zaaizw.com|zahubook.com|zk01.net|zlobin.net|zuizhong.net|zuxiku.com|zuye8.com|zyywenxue.com
+$csp=script-src 'self' * 'unsafe-inline',domain=56shuku.net|156xsbb.com|ltbook.net|shuhaige.net|ygshu.com|kbook8.com|yemancomic.com|erciyan.com|feiguaks.com|iqmxs.cc|hshfm.com|xbiqige.cc|1qxs.com|xddxsw.net|bisowu.net|zyywenxue.com|xiakezw.com|biqul.com|biqugeks.org|shumi.la|59xs.com|biqugen.com|8181zw.vip|biqugequ.org|69shumi.com|fxxs3.com|efuxs.com|i3book.com|genbiquge.com|quanbiqu.com|pinshu.org|13xsw.com|bbiquge.cc|taobiquge.com|haijiaobooksw.top|zlobin.net|piaotianxiaoshuo.com|jvbiquge.com|vipbiquge.com|jpbqg7.com|zuizhong.net|oldtimeswx.org|5book.cc|softtechsolution.org|product44.com|snxsw.com|xiexinde.net|m.6666xsw.com|m.niupizhi.net|jmshuwu.net|wodexiaoshuoh.com|tetservices.net|haitangsoshu.org|4hrz.net|x33yq.org|56xiaoshuo.net|novelser.com|ykxs.cc|biqudd.com|diyibanzhu44444.com|dbrxs.org|kaixindu.net|1ingatlan.net|gaofuwu.org|yushuwu.cloud|yswxs.com|biquge2345.com|dingdian911.com|bqug8.com|xianguke.net|kunnu.com|yourbiquge.com|biquge345.com|666biquge.com|biquwx.cc|aidu123.com|biquluo.info|bqgh.com|maxshuku.com|shukuge.com|sthuojia.net|zk01.net
 $csp=script-src 'self' * 'unsafe-inline',domain=bijiyd.com|7zhens.com|wamuku.cc|scmmxs.com|jinduxs.com|buhesw.com|luenbook.cc|zahubook.com|heciwk.com|quhesw.com|erzuwk.com|bowoxs.com|guashuge.com|mudanxs.com|mzbook.cc|haduks.com|caimozw.com|zaaizw.com|bogeks.com|haxu8.com|pucixs.com|tuqisw.com|xueyisw.com|zuye8.com|yawoxs.com|guwoxs.com|jiufuzw.com|beianxs.com|shuying6.com|mafusw.com|cule9.com|xingksw.com|enbusw.com|ruyisw.com|zuxiku.com|jinmusb.com|hunshuge.com|puyewk.com|kaaiwk.com|hadu520.com|qubosw.com|meisibook.com|cuaizw.cc|boxue8.cc|cipubook.com|ququsk.cc|yiyezao.com|jiutusw.com|chahuax.com|hanziwen.com|haduzw.com|modaoshu.com|nipubook.com|puquz.com|wuwusk.com
 $csp=script-src 'self' * 'unsafe-inline',domain=smsonline.cloud
 $csp=script-src 'self' *,domain=90shuyuan.com|akexs.com|biquge678.com|biqugezw.us|hunhunxs.com|qimiaoxiaoshuo.com|qimiaoxs.cc|qqmmxs.com|sswwxs.com|wuwxs.com|yebiquge.com|zduxs.com
@@ -19169,8 +19171,8 @@ $image,script,stylesheet,subdocument,third-party,xmlhttprequest,domain=animepahe
 $image,third-party,denyallow=cdn77.org|globalcdn.co|others-cdn.com|rncdn7.com|sb-cd.com|stream.highwebmedia.com|thumb.live.mmcdn.com|upsiloncdn.net|xvideos-cdn.com|youjizz.com|ypncdn.com,domain=pussyspace.com|pussyspace.net
 $image,third-party,domain=258zw.com
 $image,third-party,domain=258zw.com|lady1.top
-$object,script,subdocument,third-party,websocket,xmlhttprequest,domain=00ksw.com|0794.org|0sxs.com|11bqg.com|123dua.com|123wx.cc|126shu.org|12zw.net|131453.xyz|13txt.net|13xsw.com|147xiaoshuo.com|156xsbb.com|156zw.com|17k.com|1biqu.com|1pwx.com|1qxs.com|20me.net|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|23xswv.cc|24kxs.cc|2kans.org|2kxs.info|333uu.org|360xs.com|38kanshu.net|3yt.com|477zw.com|49gtk.cc|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|51eshu.com|52bqg.org|52shuku123.org|52xs.net|55561.net|56shuku.info|56xiaoshuo.net|59xs.com|622zw.com|6666xsw.com|666biquge.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|779buy.com|77xsw.cc|8181zw.vip|81book.com|82zg.com|87nb.com|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|abqg5200.com|aidu123.com|aikushuge.com|aiwx.info|aixiashu.net|aixs.la|alexij.net|b520.cc|b5200.net|bbiquge.cc|bbiquge8.net|bequmo.com|biduzw.org|bimixsw.com|biqiuge5.org|biqivge.cc|biqudd.com|biqudu.tv|biquge.ac|biquge12345.com|biquge321.com|biquge345.com|biquge365.net|biquge543.com|biquge77.net|biquge775.com|biquge85.com|biquge98.net|biqugecd.com|biqugeks.org|biqugen.net|biqugequ.org|biqugewu.net|biquluo.info|biqusk.com|biqutime.com|biqutsxs.com|bisowu.cc|bisowu.net|bokanx.com|booktxts.com|boquku.com|bqduo.cc|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|china-wuling.com|cleavagecoverup.com|damengzhu1.com|dbrxs.org|ddbqgtxt.cc|diyibanzhu.buzz|diyibanzhu9.pro|diyibanzi.com|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|efuxs.com|ehuxs.com|erciyan.com|fbqg.cc|feibzw.com|fkxs.net|fmh18.net|fxsc6.net|fxxs3.com|gaofuwu.org|gdbzkz.info|genbiquge.com|guanshuya.com|gytmh.com|haitang30.com|haitangmi.xyz|haobetter.com|hongyeshuzhai.com|hshfm.com|huananxs.top|hushuge.com|hutuxs.com|i3book.com|ibiquges.com|ibiquges.org|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|iqmxs.cc|ishisetianxia.com|ishubao.org|itshang.com|iwurexs.info|ixdzs.tw|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jmshuwu.net|jpbqg7.com|jvbiquge.com|kanshushi.com|kbook8.com|kunnu.com|lakyworld.com|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|ltxswu.me|luoqiu.io|lzbao.net|m-ia.net|maxreader.la|mcmssc.net|memduh.net|mingrenteahouse.com|msxsw.com|niupizhi.net|niuyankan.top|nuanyuehanxing.com|panguxs.org|paoshu8.com|paoshuzw.com|piaotian.la|piaotian55.com|piaotianxiaoshuo.com|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishupu.com|qishuta.info|qqxsw.so|qs1669.net|quanbiqu.com|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|rqr.cc|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shitouxs.com|shu008.com|shubaowang.cc|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sytxt.cc|taobiquge.com|tbxs.org|tellgillian.com|tianzhangs.com|timaxs.com|tongrenshe.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|vipbiquge.com|vjungle.com|wenxuem.com|wenxuemi.cc|whzh-xs.com|woaidu.info|wodexiaoshuoh.com|wolaidu1.com|wxsck.com|x23us.us|xbiqige.cc|xbiquge99.cc|xbiqugela.com|xbiquke.com|xbotaodz.com|xddxsw.net|xdingdian.cc|xhytd.com|xiakezw.com|xianguke.net|xiaoshuo.com.tw|xiashuyun.com|xiaxs.info|xinremenxs.com|xiushukong.com|xpshuku.com|xqianqian.cc|xs210.com|xs5200.com|xs7788.com|xsb-xs.com|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|yaokanwx.com|yebiquge.com|ygshu.com|yingsx.com|ykxs.cc|yourbiquge.com|yqd6.com|ysxs8.vip|yunxs.info|yushuwu.cloud|yuyougu.com|yzbg.net|zhuishubox.com|zydu3.com|zyywenxue.com|zzs5.info
-$object,script,subdocument,third-party,websocket,xmlhttprequest,domain=00ksw.com|0794.org|0sxs.com|11bqg.com|123dua.com|123wx.cc|126shu.org|12zw.net|131453.xyz|13txt.net|13xsw.com|147xiaoshuo.com|156xsbb.com|156zw.com|17k.com|1biqu.com|1pwx.com|1qxs.com|20me.net|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|23xswv.cc|24kxs.cc|2kans.org|2kxs.info|333uu.org|360xs.com|38kanshu.net|3yt.com|477zw.com|49gtk.cc|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|51eshu.com|52bqg.org|52shuku123.org|52xs.net|55561.net|56shuku.info|56xiaoshuo.net|59xs.com|622zw.com|6666xsw.com|666biquge.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|779buy.com|77xsw.cc|8181zw.vip|81book.com|82zg.com|87nb.com|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|abqg5200.com|aidu123.com|aikushuge.com|aiwx.info|aixiashu.net|aixs.la|alexij.net|b520.cc|b5200.net|bbiquge.cc|bbiquge8.net|bequmo.com|biduzw.org|bimixsw.com|biqiuge5.org|biqivge.cc|biqudd.com|biqudu.tv|biquge.ac|biquge12345.com|biquge321.com|biquge345.com|biquge365.net|biquge543.com|biquge77.net|biquge775.com|biquge85.com|biquge98.net|biqugecd.com|biqugeks.org|biqugen.net|biqugequ.org|biqugewu.net|biquluo.info|biqusk.com|biqutime.com|biqutsxs.com|bisowu.cc|bisowu.net|bokanx.com|booktxts.com|boquku.com|bqduo.cc|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|china-wuling.com|cleavagecoverup.com|damengzhu1.com|dbrxs.org|ddbqgtxt.cc|diyibanzi.com|diyibanzhu9.pro|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|efuxs.com|ehuxs.com|erciyan.com|fbqg.cc|feibzw.com|fkxs.net|fmh18.net|fxsc6.net|fxxs3.com|gaofuwu.org|gdbzkz.info|genbiquge.com|guanshuya.com|gytmh.com|haitang30.com|haitangmi.xyz|haobetter.com|hongyeshuzhai.com|hshfm.com|huananxs.top|hushuge.com|hutuxs.com|i3book.com|ibiquges.com|ibiquges.org|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|iqmxs.cc|ishisetianxia.com|ishubao.org|itshang.com|iwurexs.info|ixdzs.tw|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jmshuwu.net|jpbqg7.com|jvbiquge.com|kanshushi.com|kbook8.com|kunnu.com|lakyworld.com|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|ltxswu.me|luoqiu.io|lzbao.net|m-ia.net|maxreader.la|mcmssc.net|memduh.net|mingrenteahouse.com|msxsw.com|niupizhi.net|niuyankan.top|nuanyuehanxing.com|panguxs.org|paoshu8.com|paoshuzw.com|piaotian.la|piaotian55.com|piaotianxiaoshuo.com|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishupu.com|qishuta.info|qqxsw.so|qs1669.net|quanbiqu.com|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|rqr.cc|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shitouxs.com|shu008.com|shubaowang.cc|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sytxt.cc|taobiquge.com|tbxs.org|tellgillian.com|tianzhangs.com|timaxs.com|tongrenshe.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|vipbiquge.com|vjungle.com|wenxuemi.cc|whzh-xs.com|woaidu.info|wodexiaoshuoh.com|wolaidu1.com|wxsck.com|x23us.us|xbiqige.cc|xbiquge99.cc|xbiqugela.com|xbiquke.com|xbotaodz.com|xddxsw.net|xdingdian.cc|xhytd.com|xiakezw.com|xianguke.net|xiaoshuo.com.tw|xiashuyun.com|xiaxs.info|xinremenxs.com|xiushukong.com|xpshuku.com|xqianqian.cc|xs210.com|xs5200.com|xs7788.com|xsb-xs.com|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|yaokanwx.com|yebiquge.com|ygshu.com|yingsx.com|ykxs.cc|yourbiquge.com|yqd6.com|ysxs8.vip|yunxs.info|yushuwu.cloud|yuyougu.com|yzbg.net|zhuishubox.com|zydu3.com|zyywenxue.com|zzs5.info
+$object,script,subdocument,third-party,websocket,xmlhttprequest,domain=00ksw.com|0794.org|0sxs.com|11bqg.com|123dua.com|123wx.cc|126shu.org|12zw.net|131453.xyz|13txt.net|13xsw.com|147xiaoshuo.com|156xsbb.com|156zw.com|17k.com|1biqu.com|1pwx.com|1qxs.com|20me.net|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|23xswv.cc|24kxs.cc|2kans.org|2kxs.info|333uu.org|360xs.com|38kanshu.net|3yt.com|477zw.com|49gtk.cc|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|51eshu.com|52bqg.org|52shuku123.org|52xs.net|55561.net|56shuku.info|56xiaoshuo.net|59xs.com|622zw.com|6666xsw.com|666biquge.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|779buy.com|77xsw.cc|8181zw.vip|81book.com|82zg.com|87nb.com|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|abqg5200.com|aidu123.com|aikushuge.com|aiwx.info|aixiashu.net|aixs.la|alexij.net|b520.cc|b5200.net|bbiquge.cc|bbiquge8.net|bequmo.com|biduzw.org|bimixsw.com|biqiuge5.org|biqivge.cc|biqudd.com|biqudu.tv|biquge.ac|biquge12345.com|biquge321.com|biquge345.com|biquge365.net|biquge543.com|biquge77.net|biquge775.com|biquge85.com|biquge98.net|biqugecd.com|biqugeks.org|biqugen.net|biqugequ.org|biqugewu.net|biquluo.info|biqusk.com|biqusk.info|biqutime.com|biqutsxs.com|bisowu.cc|bisowu.net|bokanx.com|booktxts.com|boquku.com|bqduo.cc|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|china-wuling.com|cleavagecoverup.com|damengzhu1.com|dbrxs.org|ddbqgtxt.cc|diyibanzhu.buzz|diyibanzhu9.pro|diyibanzi.com|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|efuxs.com|ehuxs.com|erciyan.com|fbqg.cc|feibzw.com|fkxs.net|fmh18.net|fxsc6.net|fxxs3.com|gaofuwu.org|gdbzkz.info|genbiquge.com|guanshuya.com|gytmh.com|haitang30.com|haitangmi.xyz|haobetter.com|hongyeshuzhai.com|hshfm.com|huananxs.top|hushuge.com|hutuxs.com|i3book.com|ibiquges.com|ibiquges.org|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|iqmxs.cc|ishisetianxia.com|ishubao.org|itshang.com|iwurexs.info|ixdzs.tw|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jmshuwu.net|jpbqg7.com|jvbiquge.com|kanshushi.com|kbook8.com|kunnu.com|lakyworld.com|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|ltxswu.me|luoqiu.io|lzbao.net|m-ia.net|maxreader.la|mcmssc.net|memduh.net|mingrenteahouse.com|msxsw.com|niupizhi.net|niuyankan.top|nuanyuehanxing.com|panguxs.org|paoshu8.com|paoshuzw.com|piaotian.la|piaotian55.com|piaotianxiaoshuo.com|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishupu.com|qishuta.info|qqxsw.so|qs1669.net|quanbiqu.com|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|rqr.cc|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shitouxs.com|shu008.com|shubaowang.cc|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sytxt.cc|taobiquge.com|tbxs.org|tellgillian.com|tianzhangs.com|timaxs.com|tongrenshe.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|vipbiquge.com|vjungle.com|wenxuem.com|wenxuemi.cc|whzh-xs.com|woaidu.info|wodexiaoshuoh.com|wolaidu1.com|wxsck.com|x23us.us|xbiqige.cc|xbiquge99.cc|xbiqugela.com|xbiquke.com|xbotaodz.com|xddxsw.net|xdingdian.cc|xhytd.com|xiakezw.com|xianguke.net|xiaoshuo.com.tw|xiashuyun.com|xiaxs.info|xinremenxs.com|xiushukong.com|xpshuku.com|xqianqian.cc|xs210.com|xs5200.com|xs7788.com|xsb-xs.com|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|yaokanwx.com|yebiquge.com|ygshu.com|yingsx.com|ykxs.cc|yourbiquge.com|yqd6.com|ysxs8.vip|yunxs.info|yushuwu.cloud|yuyougu.com|yzbg.net|zhuishubox.com|zydu3.com|zyywenxue.com|zzs5.info
+$object,script,subdocument,third-party,websocket,xmlhttprequest,domain=00ksw.com|0794.org|0sxs.com|11bqg.com|123dua.com|123wx.cc|126shu.org|12zw.net|131453.xyz|13txt.net|13xsw.com|147xiaoshuo.com|156xsbb.com|156zw.com|17k.com|1biqu.com|1pwx.com|1qxs.com|20me.net|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|23xswv.cc|24kxs.cc|2kans.org|2kxs.info|333uu.org|360xs.com|38kanshu.net|3yt.com|477zw.com|49gtk.cc|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|51eshu.com|52bqg.org|52shuku123.org|52xs.net|55561.net|56xiaoshuo.net|59xs.com|622zw.com|6666xsw.com|666biquge.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|779buy.com|77xsw.cc|8181zw.vip|81book.com|82zg.com|87nb.com|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|abqg5200.com|aidu123.com|aikushuge.com|aiwx.info|aixiashu.net|aixs.la|alexij.net|b520.cc|b5200.net|bbiquge.cc|bbiquge8.net|bequmo.com|biduzw.org|bimixsw.com|biqiuge5.org|biqivge.cc|biqudd.com|biqudu.tv|biquge.ac|biquge12345.com|biquge321.com|biquge345.com|biquge365.net|biquge543.com|biquge77.net|biquge775.com|biquge85.com|biquge98.net|biqugecd.com|biqugeks.org|biqugen.net|biqugequ.org|biqugewu.net|biquluo.info|biqusk.info|biqutime.com|biqutsxs.com|bisowu.cc|bisowu.net|bokanx.com|booktxts.com|boquku.com|bqduo.cc|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|china-wuling.com|cleavagecoverup.com|damengzhu1.com|dbrxs.org|ddbqgtxt.cc|diyibanzi.com|diyibanzhu9.pro|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|efuxs.com|ehuxs.com|erciyan.com|fbqg.cc|feibzw.com|fkxs.net|fmh18.net|fxsc6.net|fxxs3.com|gaofuwu.org|gdbzkz.info|genbiquge.com|guanshuya.com|gytmh.com|haitang30.com|haitangmi.xyz|haobetter.com|hongyeshuzhai.com|hshfm.com|huananxs.top|hushuge.com|hutuxs.com|i3book.com|ibiquges.com|ibiquges.org|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|iqmxs.cc|ishisetianxia.com|ishubao.org|itshang.com|iwurexs.info|ixdzs.tw|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jmshuwu.net|jpbqg7.com|jvbiquge.com|kanshushi.com|kbook8.com|kunnu.com|lakyworld.com|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|ltxswu.me|luoqiu.io|lzbao.net|m-ia.net|maxreader.la|mcmssc.net|memduh.net|mingrenteahouse.com|msxsw.com|niupizhi.net|niuyankan.top|nuanyuehanxing.com|panguxs.org|paoshu8.com|paoshuzw.com|piaotian.la|piaotian55.com|piaotianxiaoshuo.com|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishupu.com|qishuta.info|qqxsw.so|qs1669.net|quanbiqu.com|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|rqr.cc|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shitouxs.com|shu008.com|shubaowang.cc|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sytxt.cc|taobiquge.com|tbxs.org|tellgillian.com|tianzhangs.com|timaxs.com|tongrenshe.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|vipbiquge.com|vjungle.com|wenxuemi.cc|whzh-xs.com|woaidu.info|wodexiaoshuoh.com|wolaidu1.com|wxsck.com|x23us.us|xbiqige.cc|xbiquge99.cc|xbiqugela.com|xbiquke.com|xbotaodz.com|xddxsw.net|xdingdian.cc|xhytd.com|xiakezw.com|xianguke.net|xiaoshuo.com.tw|xiashuyun.com|xiaxs.info|xinremenxs.com|xiushukong.com|xpshuku.com|xqianqian.cc|xs210.com|xs5200.com|xs7788.com|xsb-xs.com|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|yaokanwx.com|yebiquge.com|ygshu.com|yingsx.com|ykxs.cc|yourbiquge.com|yqd6.com|ysxs8.vip|yunxs.info|yushuwu.cloud|yuyougu.com|yzbg.net|zhuishubox.com|zydu3.com|zyywenxue.com|zzs5.info
 $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-load.com|img-load.com
 $popup,domain=cloudnestra.com,badfilter
 $popup,third-party,domain=1337x.buzz|76fengyun.com|adblockeronstape.me|adblockeronstreamtape.me|adblockeronstrtape.xyz|adblockplustape.com|adblockplustape.xyz|adblockstreamtape.art|adblockstreamtape.fr|adblockstreamtape.site|adblocktape.online|adblocktape.store|adblocktape.wiki|advertisertape.com|animeworld.biz|antiadtape.com|atrocidades18.net|avsdown.com|cloudemb.com|cloudvideo.tv|d000d.com|databasegdriveplayer.xyz|datanodes.to|dembed1.com|diampokusy.com|dirproxy.info|dood.la|dood.li|dood.pm|dood.re|dood.sh|dood.so|dood.to|dood.watch|dood.wf|dood.ws|dood.yt|doods.pro|dooood.com|downdv.com|downdvs.com|downhhh.com|ds2play.com|embedsito.com|fembed-hd.com|file-upload.com|filemoon.sx|geoip.redirect-ads.com|gettapeads.com|gogoanime.lol|gogoanime.nl|haes.tech|hentai2read.com|hubfiles.ws|hydrax.xyz|imedown.info|jandown.com|katfile.com|kissanime.lol|livetv498.me|loader.to|luluvdo.com|mega4upload.net|mimima.com|mixdroop.co|mixdrop.ag|mixdrop.bz|mixdrop.click|mixdrop.club|mixdrop.nu|mixdrop.ps|mixdrop.si|mixdrop.sx|mixdrop.to|mixdrp.co|mixdrp.to|mnks.jxedt.com|noblocktape.com|okru.link|oneproxy.org|piracyproxy.biz|piraproxy.info|pixroute.com|playtube.ws|porn-tube-club.com|rmdown.com|sbfast.com|sbplay2.xyz|sbthe.com|scloud.online|shavetape.cash|slmaxed.com|soyunpan.com|ssbstream.net|stapadblockuser.info|stapadblockuser.xyz|stape.fun|stape.me|stapewithadblock.beauty|stapewithadblock.monster|stapewithadblock.xyz|strcloud.in|streamadblocker.cc|streamadblocker.com|streamadblocker.store|streamadblocker.xyz|streamlare.com|streamnoads.com|streamta.pe|streamtape.cc|streamtape.com|streamtape.to|streamtape.xyz|streamtapeadblock.art|streamtapeadblockuser.art|streamtapeadblockuser.homes|streamtapeadblockuser.monster|streamtapeadblockuser.xyz|strtape.cloud|strtapeadblocker.xyz|strtapewithadblock.art|strtapewithadblock.xyz|strtpe.link|supervideo.tv|suzihaza.com|tapeadsenjoyer.com|tapeadvertisement.com|tapeantiads.com|tapeblocker.com|tapelovesads.org|tapenoads.com|tapepops.com|tapewithadblock.com|tapewithadblock.org|theproxy.ws|trafficdepot.xyz|tubeload.co|un-block-voe.net|uproxy.co|upstream.to|upvid.biz|userload.co|vanfem.com|vgfplay.com|vidcloud9.com|vidlox.me|viewsb.com|vivo.sx|voe-unblock.com|voe-unblock.net|voe.sx|voeunblock1.com|voeunblock2.com|voiranime.com|watchsb.com|wiztube.xyz|wootly.ch|xmflv.com|y2mate.is|ytmp3.sh
@@ -22706,8 +22708,8 @@ $xmlhttprequest,third-party,redirect-rule=noop.js,domain=bizjournals.com,script
 /\/\?shareName=[0-9]+.*[a-z]{1,6}/$document
 /\/\?shareName=[a-z]{1,6}[0-9]+/$document
 /\/\w{17}\//$script,~third-party,domain=haitangwenxue999.com|hbhmzt.com|lancaizhu.com|shruxiang.com|xiguashuwu.com|xiguashuwu4.com
-/\/\w{8}\/\w{10}\./$script,~third-party,domain=00ksw.com|0794.org|123dua.com|123wx.cc|126shu.org|12zw.net|13txt.net|147xiaoshuo.com|17k.com|1biqu.com|1pwx.com|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|2kk.la|2kxs.info|2kzw.info|31xa.org|360xs.com|3yt.com|3yt.la|477zw.com|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|52xs.net|56shuku.info|59xs.com|6666xsw.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|77xsw.cc|81book.com|88106.la|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|aidu123.com|aikushuge.com|aiwx.info|aixiashu.info|aixiashu.net|aixs.la|b520.cc|b5200.net|badaoge.org|bbiquge.cc|bbiquge8.net|bequmo.com|bimixsw.com|biqivge.cc|biqudd.com|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqugewu.net|biquke.info|biquluo.info|biqusk.com|biqusk.la|biqutsxs.com|bookszw.com|boquku.com|bqgns.com|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|chensiwx.com|damengzhu1.com|ddbqgtxt.cc|diyibanzhu9.pro|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|duswx.com|fxsc6.net|gaofuwu.org|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jingxiaoren.com|jmshuwu.net|kanshushi.com|kudushu.org|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|luoqiu.io|maxreader.la|mayiwsk.com|mcmssc.net|mhtxs.net|mingrenteahouse.com|miuyunzw.com|nuanyuehanxing.com|paoshu8.com|paoshu8.info|paoshuzw.com|piaotian.la|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishuta.info|qqxsw.so|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shenshuzw.net|shu008.com|shubaowang.cc|shukuge.com|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sxcnw.net|sytxt.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|wenxuem.com|wenxuemi.cc|whzh-xs.com|wodexiaoshuoh.com|wolaidu1.com|x23us.us|xbiquge99.cc|xbiqugela.com|xbiqugu.la|xbiquke.com|xbiquzw.net|xbotaodz.com|xdingdian.cc|xhytd.com|xiashuyun.com|xiaxs.info|xinremenxs.com|xiumb12.com|xiushukong.com|xpshuku.com|xqishuta.net|xs5200.com|xs7788.com|xsb-xs.com|xshuquge.net|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.la|xuanshu.org|xuessex.com|xvipxs.net|xwbxsw1.com|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|ygshu.com|yingsx.com|yqd6.com|ysxs8.vip|yunxs.info|yuyougu.com|zhuishubox.com|zydu3.com|zzs5.info
-/\/\w{8}\/\w{10}\./$script,~third-party,domain=00ksw.com|0794.org|123dua.com|123wx.cc|126shu.org|12zw.net|13txt.net|147xiaoshuo.com|17k.com|1biqu.com|1pwx.com|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|2kk.la|2kxs.info|2kzw.info|31xa.org|360xs.com|3yt.com|3yt.la|477zw.com|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|52xs.net|56shuku.info|59xs.com|6666xsw.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|77xsw.cc|81book.com|88106.la|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|aidu123.com|aikushuge.com|aiwx.info|aixiashu.info|aixiashu.net|aixs.la|b520.cc|b5200.net|badaoge.org|bbiquge.cc|bbiquge8.net|bequmo.com|bimixsw.com|biqivge.cc|biqudd.com|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqugewu.net|biquke.info|biquluo.info|biqusk.com|biqusk.la|biqutsxs.com|bookszw.com|boquku.com|bqgns.com|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|chensiwx.com|damengzhu1.com|ddbqgtxt.cc|diyibanzhu9.pro|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|duswx.com|fxsc6.net|gaofuwu.org|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jingxiaoren.com|jmshuwu.net|kanshushi.com|kudushu.org|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|luoqiu.io|maxreader.la|mayiwsk.com|mcmssc.net|mhtxs.net|mingrenteahouse.com|miuyunzw.com|nuanyuehanxing.com|paoshu8.com|paoshu8.info|paoshuzw.com|piaotian.la|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishuta.info|qqxsw.so|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shenshuzw.net|shu008.com|shubaowang.cc|shukuge.com|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sxcnw.net|sytxt.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|wenxuemi.cc|whzh-xs.com|wodexiaoshuoh.com|wolaidu1.com|x23us.us|xbiquge99.cc|xbiqugela.com|xbiqugu.la|xbiquke.com|xbiquzw.net|xbotaodz.com|xdingdian.cc|xhytd.com|xiashuyun.com|xiaxs.info|xinremenxs.com|xiumb12.com|xiushukong.com|xpshuku.com|xqishuta.net|xs5200.com|xs7788.com|xsb-xs.com|xshuquge.net|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.la|xuanshu.org|xuessex.com|xvipxs.net|xwbxsw1.com|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|ygshu.com|yingsx.com|yqd6.com|ysxs8.vip|yunxs.info|yuyougu.com|zhuishubox.com|zydu3.com|zzs5.info
+/\/\w{8}\/\w{10}\./$script,~third-party,domain=00ksw.com|0794.org|123dua.com|123wx.cc|126shu.org|12zw.net|13txt.net|147xiaoshuo.com|17k.com|1biqu.com|1pwx.com|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|2kk.la|2kxs.info|2kzw.info|31xa.org|360xs.com|3yt.com|3yt.la|477zw.com|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|52xs.net|56shuku.info|59xs.com|6666xsw.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|77xsw.cc|81book.com|88106.la|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|aidu123.com|aihytd.com|aikushuge.com|aiwx.info|aixiashu.info|aixiashu.net|aixs.la|b520.cc|b5200.net|badaoge.org|bbiquge.cc|bbiquge8.net|bequmo.com|bimixsw.com|biqivge.cc|biqudd.com|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqugewu.net|biquke.info|biquluo.info|biqusk.com|biqusk.info|biqusk.la|biqutsxs.com|bookszw.com|boquku.com|bqgns.com|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|chensiwx.com|damengzhu1.com|ddbqgtxt.cc|diyibanzhu9.pro|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|duswx.com|fxsc6.net|gaofuwu.org|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jingxiaoren.com|jmshuwu.net|kanshushi.com|kudushu.org|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|luoqiu.io|maxreader.la|mayiwsk.com|mcmssc.net|mhtxs.net|mingrenteahouse.com|miuyunzw.com|nuanyuehanxing.com|paoshu8.com|paoshu8.info|paoshuzw.com|piaotian.la|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishuta.info|qqxsw.so|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shenshuzw.net|shu008.com|shubaowang.cc|shukuge.com|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sxcnw.net|sytxt.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|wenxuem.com|wenxuemi.cc|whzh-xs.com|wodexiaoshuoh.com|wolaidu1.com|x23us.us|xbiquge99.cc|xbiqugela.com|xbiqugu.la|xbiquke.com|xbiquzw.net|xbotaodz.com|xdingdian.cc|xhytd.com|xiashuyun.com|xiaxs.info|xinremenxs.com|xiumb12.com|xiushukong.com|xpshuku.com|xqishuta.net|xs5200.com|xs7788.com|xsb-xs.com|xshuquge.net|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.la|xuanshu.org|xuessex.com|xvipxs.net|xwbxsw1.com|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|ygshu.com|yingsx.com|yqd6.com|ysxs8.vip|yunxs.info|yuyougu.com|zhuishubox.com|zydu3.com|zzs5.info
+/\/\w{8}\/\w{10}\./$script,~third-party,domain=aihytd.com|00ksw.com|0794.org|123dua.com|123wx.cc|126shu.org|12zw.net|13txt.net|147xiaoshuo.com|17k.com|1biqu.com|1pwx.com|23hh.com|23qb.com|23qb.net|23sk.net|23us.tw|23wxx.com|23xstxt.net|2kk.la|2kxs.info|2kzw.info|31xa.org|360xs.com|3yt.com|3yt.la|477zw.com|4xiaoshuo.net|50zw.co|50zw.com|50zww.net|52xs.net|59xs.com|6666xsw.com|67shu.net|69kshu.win|69zww.com|7017k.net|777zw.net|77xsw.cc|81book.com|88106.la|93xscc.com|99mk.net|9tiefu.com|a6ksw.net|aidu123.com|aikushuge.com|aiwx.info|aixiashu.info|aixiashu.net|aixs.la|b520.cc|b5200.net|badaoge.org|bbiquge.cc|bbiquge8.net|bequmo.com|bimixsw.com|biqivge.cc|biqudd.com|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqugewu.net|biquke.info|biquluo.info|biqusk.info|biqusk.la|biqutsxs.com|bookszw.com|boquku.com|bqgns.com|bqq999.cc|bqwxg8.com|bshuku.com|bxwx.live|bxwx00.com|changduzw.com|chensiwx.com|damengzhu1.com|ddbqgtxt.cc|diyibanzhu9.pro|dizishu.cc|dobiez.com|doupocangqiong.info|dpcq1.com|dpcq1.net|duswx.com|fxsc6.net|gaofuwu.org|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibotaodz.org|idzs.org|ijjjxs.net|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|jieshengit.com|jiezhong.cc|jingwubook.com|jingxiaoren.com|jmshuwu.net|kanshushi.com|kudushu.org|lewen123.com|lewenge.cc|lewxs.com|liewenn.com|liudatxt.org|longzu5.net|luoqiu.io|maxreader.la|mayiwsk.com|mcmssc.net|mhtxs.net|mingrenteahouse.com|miuyunzw.com|nuanyuehanxing.com|paoshu8.com|paoshu8.info|paoshuzw.com|piaotian.la|pksge.com|prpcoin.com|qiqidu.net|qishula.com|qishuta.info|qqxsw.so|quge66.com|ranwen.la|rizhaoxs.com|roushuwu6.com|sdhear.com|shanhaimiwenlu.com|shenshuxs.org|shenshuzw.net|shu008.com|shubaowang.cc|shukuge.com|shumi.la|shumil.co|shuquso.com|shuyy8.com|silukex.com|siluwx.org|sinodan.cc|sjks88.com|soduha.la|sthuojia.org|stxsw.com|sxcnw.net|sytxt.cc|tpsge.info|trxs.cc|tutengzw.com|txtduo.com|txtwan.com|tysk.cc|u33.cc|u33.me|wenxuemi.cc|whzh-xs.com|wodexiaoshuoh.com|wolaidu1.com|x23us.us|xbiquge99.cc|xbiqugela.com|xbiqugu.la|xbiquke.com|xbiquzw.net|xbotaodz.com|xdingdian.cc|xhytd.com|xiashuyun.com|xiaxs.info|xinremenxs.com|xiumb12.com|xiushukong.com|xpshuku.com|xqishuta.net|xs5200.com|xs7788.com|xsb-xs.com|xshuquge.net|xstt5.com|xszww8.net|xuanjiezhimen.org|xuanshu.la|xuanshu.org|xuessex.com|xvipxs.net|xwbxsw1.com|xwenxuem.com|xxbiqudu.com|xygwh.cc|xyuanzunxs.com|ygshu.com|yingsx.com|yqd6.com|ysxs8.vip|yunxs.info|yuyougu.com|zhuishubox.com|zydu3.com|zzs5.info
 /\/ads\/.*\.html$/$empty,first-party,match-case,xmlhttprequest
 /\/assets?\/(jquery\/(jquery|slim)-\d\.\d\.(\d\.)?|angular\.)min\.js\?[a-zA-Z0-9=&_-]{10,19}$/$first-party,match-case,script,xmlhttprequest
 /\/browser\/show\?i=[a-z0-9]{16}$/$important,popunder,popup
@@ -36342,7 +36344,7 @@ $xmlhttprequest,third-party,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||lesports.com/pc/??*/click_statistics/
 @@||letocard.fr/wp-content/uploads/$image,~third-party
 @@||libs.baidu.com^$domain=0794.org|11bqg.com|12zw.net|1biqu.com|23hh.com|23sk.net|23wxx.com|3yt.com|4xiaoshuo.net|56shuku.info|777zw.net|81book.com|99mk.net|aidu123.com|aikushuge.com|aiwx.info|aixs.la|bequmo.com|bimixsw.com|biqivge.cc|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqutsxs.com|bshuku.com|bxwx.live|bxwx.org|damengzhu1.com|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibiquges.org|ibotaodz.org|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|lewenge.cc|liewenn.com|liudatxt.org|m.supfree.net|paoshu8.com|paoshuzw.com|pksge.com|qishuta.info|shu008.com|shumil.co|silukex.com|siluwx.org|sthuojia.org|tutengzw.com|u33.cc|wenxuem.com|xbiquke.com|xbotaodz.com|xdingdian.cc|xiaxs.info|xs5200.com|xszww8.net|xuanshu.org|xuessex.com|xvipxs.net|yqd6.com|yunxs.info|zjsw.org|zyywenxue.com|zzs5.info
-@@||libs.baidu.com^$domain=0794.org|11bqg.com|12zw.net|1biqu.com|23hh.com|23sk.net|23wxx.com|3yt.com|4xiaoshuo.net|56shuku.info|777zw.net|81book.com|99mk.net|aidu123.com|aikushuge.com|aiwx.info|aixs.la|bequmo.com|bimixsw.com|biqivge.cc|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqutsxs.com|bshuku.com|bxwx.live|bxwx.org|damengzhu1.com|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibiquges.org|ibotaodz.org|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|lewenge.cc|liewenn.com|liudatxt.org|paoshu8.com|paoshuzw.com|pksge.com|qishuta.info|shu008.com|shumil.co|silukex.com|siluwx.org|sthuojia.org|tutengzw.com|u33.cc|xbiquke.com|xbotaodz.com|xdingdian.cc|xiaxs.info|xs5200.com|xszww8.net|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|yqd6.com|yunxs.info|zjsw.org|zyywenxue.com|zzs5.info
+@@||libs.baidu.com^$domain=0794.org|11bqg.com|12zw.net|1biqu.com|23hh.com|23sk.net|23wxx.com|3yt.com|4xiaoshuo.net|777zw.net|81book.com|99mk.net|aidu123.com|aikushuge.com|aiwx.info|aixs.la|bequmo.com|bimixsw.com|biqivge.cc|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqutsxs.com|bshuku.com|bxwx.live|bxwx.org|damengzhu1.com|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibiquges.org|ibotaodz.org|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|lewenge.cc|liewenn.com|liudatxt.org|paoshu8.com|paoshuzw.com|pksge.com|qishuta.info|shu008.com|shumil.co|silukex.com|siluwx.org|sthuojia.org|tutengzw.com|u33.cc|xbiquke.com|xbotaodz.com|xdingdian.cc|xiaxs.info|xs5200.com|xszww8.net|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|yqd6.com|yunxs.info|zjsw.org|zyywenxue.com|zzs5.info
 @@||libs.baidu.com^$domain=m.supfree.net
 @@||linetv.tw^$generichide
 @@||linetv.tw^*/ad
@@ -39751,7 +39753,7 @@ ap7am.com##.first-ad-adp
 ap7am.com##.prk1
 ap7am.com##.tb-dt
 ap7am.com,bestlifeonline.com,zeenews.india.com##.first-ad
-ap7am.com,boyfriendtv.com,downforeveryoneorjustme.com,dropstab.com,eupersonalfinance.eu,hentai-moon.com,m.ensonhaber.com,megatube.xxx,mgsm.pl,okporn.xxx,omgjav.com,pornoreino.com,productreview.com.au,rule34.xxx,slixa.com,stremio-addons.net,techinferno.com,useragents.me,videohelp.com##a[rel="sponsored"]
+ap7am.com,boyfriendtv.com,downforeveryoneorjustme.com,dropstab.com,eupersonalfinance.eu,hentai-moon.com,m.ensonhaber.com,majorgeeks.com,megatube.xxx,mgsm.pl,okporn.xxx,omgjav.com,pornoreino.com,productreview.com.au,rule34.xxx,slixa.com,stremio-addons.net,techinferno.com,useragents.me,videohelp.com##a[rel="sponsored"]
 apachecn.org###coo_banner_WideScreen
 apachecn.org##.md-banner
 apartmenttherapy.com,cubbyathome.com,thekitchn.com##.StickyFooter
@@ -46577,7 +46579,7 @@ decrypt.co##div.post-content > div.post-content-w-full:has(> div > div[id^="decr
 decrypt.co##main .sticky:has(> .relative[style]:only-child > div[id*="_topbanner-"]:only-child)
 decrypt.co##main .sticky:has(> .relative[style]:only-child:empty)
 decrypt.co#?#span:has-text(AD)
-decrypt.co,gizmodo.com,headlinesplus.com,lgbtqnation.com,space.com##.aspect-video
+decrypt.co,gizmodo.com,headlinesplus.com,lgbtqnation.com,mycoloradoparks.com,space.com##.aspect-video
 decrypt.co,metabattle.com##div[style^="min-width: 300px;"]
 deemix.org##+js(remove-node-text, script, FingerprintJS)
 deep-edge.net,forums.digitalspy.com,immobilienscout24.de,marketwatch.com,ullu-egg.com#@#.has-ad
@@ -49857,6 +49859,7 @@ filtercams.com###bannerFC
 filthybritishporn.com##.bnnr
 fimfiction.net##.sponsor-reminder
 final-fantasy.cc#@#.ad_left
+finance.biggo.com##.AdSlot_container__FaFmg
 finance.eastmoney.com###ContentBody > p[style="text-align:center;"]:has(> a[href^="https://acttg.eastmoney.com/pub/"])
 finance.ettoday.net##.all_news_text1
 finance.ifeng.com###box_img
@@ -62635,6 +62638,7 @@ mybrowseraddon.com##.container > div[style="text-align:center;min-height:90px"]
 mybrowseraddon.com##.sections > div.section-box:has(> div.container > div[style] > ins.adsbygoogle)
 mycast.io##+js(abort-current-script, document.getElementById, blocking_ads)
 mycleanmymac.com
+mycoloradoparks.com##.pt-header-offset
 mycq.qq.com##div[style^="width:960px;"]
 mydaddy.cc###adc
 mydaddy.cc##+js(set-constant, adt, 0)
@@ -82530,6 +82534,7 @@ zzzyk.com###Tinfo
 ||2rwonuh.com^
 ||2s2enegt0.de^
 ||2s5rm8cz8p.com^
+||2s834jr0a.com^
 ||2smarttracker.com^
 ||2smarttracker.com^$popup
 ||2spdo6g9h.de^
@@ -82573,6 +82578,7 @@ zzzyk.com###Tinfo
 ||2y8mow8wrzgf45m6yo2o5n.cfd^
 ||2yh6rubr2nwkyyrx.cfd^
 ||2yjw.com/statics/js/jquery.min.
+||2ykctmy6vupeigykz52xmcgojru8mpok86.cfd^
 ||2ykz4plj.xyz^
 ||2ypqjxnzo.com^
 ||2ytoxb1r7.com^
@@ -84752,9 +84758,11 @@ zzzyk.com###Tinfo
 ||81bkkx81zd.com^
 ||81book.com/static/scripts/1.js
 ||81book.com/static/scripts/common.
+||81pgjxnqp1ftiqwvvh1gl.rest^
 ||81wx.info^
 ||82-70-60-43.sslip.io^
 ||82d36b5fc4.com^
+||82f8030784.com^
 ||82meu8tr.f8pt84u4klm9mxnb6el.cyou^
 ||82o9v830.com^
 ||82rvpn.fpqzqrw4fjoor2lqiny3l.cyou^
@@ -87639,6 +87647,7 @@ zzzyk.com###Tinfo
 ||aamt.nbcnews.com^
 ||aamt.newsapp.telemundo.com^
 ||aamt.today.com^
+||aamtsayh.com^
 ||aan.amazon.*^
 ||aan.amazon.com^
 ||aan8bq.ru^
@@ -100536,6 +100545,7 @@ zzzyk.com###Tinfo
 ||apqcjj.celford.com^
 ||apqmxf.curama.jp^
 ||aprci.ruggable.eu^
+||apresemboss.click^
 ||apricot48.com^
 ||aprioribld.cfd^
 ||apritvun.com^
@@ -103413,6 +103423,7 @@ zzzyk.com###Tinfo
 ||backend-pixel.zotek.io^
 ||backend-sgtm.tugitark.com^
 ||backend.qimtek.se^
+||backersmungoos.com^
 ||backgroundrunway.com^
 ||backgroundrunway.com^$popup
 ||backgrounds.wetransfer.net$image
@@ -104135,6 +104146,7 @@ zzzyk.com###Tinfo
 ||bayboltrubdownoutshot.cyou^
 ||bayctrk.com^
 ||baycwn.cornilleau.com^
+||bayeddoubter.rest^
 ||bayokmisstayusques.cfd^
 ||bayshorline.com^
 ||bayshorline.com^$document
@@ -104919,6 +104931,7 @@ zzzyk.com###Tinfo
 ||bekannt-im-web.de^
 ||bekco.xyz^
 ||bekickmohels.com^
+||bekkowakenspantoon.cyou^
 ||beknowngluerszymoses.cfd^
 ||bekxamptznio.com^
 ||belabortechousyappers.cyou^
@@ -105532,6 +105545,7 @@ zzzyk.com###Tinfo
 ||bgtib222.com^
 ||bgtma.favorites.com^
 ||bgtpzv.vardvaskan.se^
+||bgtwknxqlpp.com^
 ||bgugeaaizftuv.space^
 ||bguzl.rockstaroriginal.com^
 ||bgverrhitahtfy.com^
@@ -106908,6 +106922,7 @@ zzzyk.com###Tinfo
 ||bloomsend.com^
 ||bloopersporouscaunch.cfd^
 ||bloopromaika.cfd^
+||blossomfx.cn^
 ||blossomrainbow.pro^
 ||blossoms.com^$third-party
 ||blossomstorm.com^
@@ -107237,6 +107252,7 @@ zzzyk.com###Tinfo
 ||bmxveesrzlzyg.online^
 ||bmyrihf.icu^
 ||bmyudk.clarins.de^
+||bmyvaqzisqu.de^
 ||bmziog.supplyanddemand.co.uk^
 ||bmznrj7oi.com^
 ||bmzuyj.nifty.com^
@@ -109079,6 +109095,7 @@ zzzyk.com###Tinfo
 ||burldh.made-kim.co.kr^
 ||burlerornate.com^
 ||burleyalgy.com^
+||burliessowl.rest^
 ||burlscastlet.cyou^
 ||burlyringman.qpon^
 ||burlywhistle.com^
@@ -110076,6 +110093,7 @@ zzzyk.com###Tinfo
 ||cachetsagain.click^
 ||cachewabbler.com^
 ||cachinafalters.cyou^
+||cachoumuckily.rest^
 ||cachoustalls.cyou^
 ||cachuadirked.top^
 ||cacklegrievingtank.com^
@@ -111564,6 +111582,7 @@ zzzyk.com###Tinfo
 ||casseaku.cfd^
 ||casserole59.top^
 ||cassette.planetecycle.com^
+||cassglutter.com^
 ||cassiasgite.cfd^
 ||cast-imp.jtbc.co.kr^
 ||cast.net.anwalt.de^
@@ -112852,6 +112871,7 @@ zzzyk.com###Tinfo
 ||celluledrow.cfd^
 ||celoe.xyz^
 ||celqpnfalyrqf.space^
+||celtismbenny.rest^
 ||celtiswetters.com^
 ||celtra.com^
 ||celusgmmpzlur.space^
@@ -113311,6 +113331,7 @@ zzzyk.com###Tinfo
 ||charger44.com^
 ||charhometown.com^
 ||chariotflex.click^
+||chariotsixfoilbumelia.cyou^
 ||charitablewithdrawal.com^
 ||charitylingoreformer.com^
 ||charkshiite.qpon^
@@ -115027,6 +115048,7 @@ zzzyk.com###Tinfo
 ||clmm88.co^
 ||clmmandkbvlto.space^
 ||clmmz.me^
+||clmwwmzceoswb.website^
 ||cln.willyporn.com^
 ||clnbze.dziennikbaltycki.pl^
 ||clnbze.dzienniklodzki.pl^
@@ -116789,6 +116811,7 @@ zzzyk.com###Tinfo
 ||con.agsproservices.com^
 ||con.earthsync.shop^
 ||conablevictussceptry.cfd^
+||conamedpycnid.cyou^
 ||conan.screencast-o-matic.com^
 ||conanttopspin.com^
 ||conative.de^
@@ -119109,6 +119132,7 @@ zzzyk.com###Tinfo
 ||crunchyroll.com/awidget/
 ||crunchysheathstruck.com^
 ||crunkdemur.rest^
+||crunkwallaby.com^
 ||cruntn.receno.com^
 ||crusdezalgozq.space^
 ||crusepipidwhittaw.cfd^
@@ -119444,7 +119468,6 @@ zzzyk.com###Tinfo
 ||csymyphcoxlbg.site^
 ||csyys0731.com^
 ||cszfsb.uniquefabric.ru^
-||cszpra.com^*.gif
 ||cszz.ru^
 ||ct-errs.cartrawler.com^
 ||ct.beslist.nl^
@@ -120528,6 +120551,7 @@ zzzyk.com###Tinfo
 ||cyjbdyvaebhfk.site^
 ||cyjzstlbndlby.online^
 ||cykekumiss.com^
+||cykifekaponufu.com^
 ||cylinder35.top^
 ||cylindrical-suggestion.com^
 ||cylindrical-wave.com^
@@ -122970,6 +122994,7 @@ zzzyk.com###Tinfo
 ||daima.yggk.net^
 ||daima.ysdui.com^
 ||daimg.encar.com^
+||daimielkibitka.click^
 ||dainchausantfleck.qpon^
 ||daintilyrare.com^
 ||daintpluffyscholia.cyou^
@@ -130319,6 +130344,7 @@ zzzyk.com###Tinfo
 ||demowebcode.online^$popup
 ||demqh.juniperoffice.com^
 ||demtefwuys.com^
+||demvutupcbboo.website^
 ||denakop.com^
 ||denariibrocked.com^
 ||denatmysosts.com^
@@ -130390,6 +130416,7 @@ zzzyk.com###Tinfo
 ||deprorigan.click^
 ||depthschokedirected.com^
 ||depthsdeficitunited.com^
+||depucelaisled.rest^
 ||depucelborasca.cfd^
 ||depureplowers.cyou^
 ||depurgearomas.com^
@@ -131887,6 +131914,7 @@ zzzyk.com###Tinfo
 ||dismas.novusordowatch.org^
 ||dismisscomplicatedfoolproof.com^
 ||dismisshappenedhasten.com^
+||dismitflux.com^
 ||disnestazorian.com^
 ||disnewmuilla.cfd^
 ||disney.net.mydays.de^
@@ -136312,6 +136340,7 @@ zzzyk.com###Tinfo
 ||ecovk.trudiagnostic.com^
 ||ecp.eitacasaperfeita.com.br^
 ||ecpipouvmimkr.site^
+||ecpjknx5ukywjt89y4zhv.cfd^
 ||ecpoc.com/style/ad
 ||ecpwiwtrqazdq.site^
 ||ecqwmhtxjwahw.online^
@@ -142087,6 +142116,7 @@ zzzyk.com###Tinfo
 ||faustermizen.click^
 ||fausterribald.click^
 ||fauvestrove.com^
+||fauvismfowler.com^
 ||fauvistfreen.cfd^
 ||fauzxn.hairlavie.com^
 ||favar.camplejeuneclaimscenter.com^
@@ -144611,6 +144641,7 @@ zzzyk.com###Tinfo
 ||fngvepnjonsdl.online^
 ||fngwdl.allheart.com^
 ||fnhryddxsfvyv.site^
+||fnhsrjzaemzhi.online^
 ||fnimszzhutvpo.website^
 ||fnjdphpor.com^
 ||fnjtzyenumtxd.space^
@@ -145441,6 +145472,7 @@ zzzyk.com###Tinfo
 ||fpyf8.com^
 ||fpyfmm37pg-service.net.mydays.de^
 ||fpz4gr87mq.com^
+||fq75yz8rgxw8yu4w7l34t68yu42v6.rest^
 ||fqadcwyr.com^
 ||fqbazpdbkbvxt.online^
 ||fqbbd.simplyorganicbamboo.com^
@@ -149565,6 +149597,7 @@ zzzyk.com###Tinfo
 ||glowingstream.com^
 ||glowtanager.click^
 ||glozedcozen.cyou^
+||glozesyuanlamda.cyou^
 ||glpbvy.cuponatic.com^
 ||glpca.com^
 ||glpfi.casetify.com^
@@ -151486,6 +151519,7 @@ zzzyk.com###Tinfo
 ||gripcorn.com^
 ||gripdownload.co^
 ||gripdownload.co^$third-party
+||grippechakobualii.cyou^
 ||gripper.onrobot.com^
 ||gripping-bread.com^
 ||gripping-table.com^
@@ -151498,6 +151532,7 @@ zzzyk.com###Tinfo
 ||gritrig.com^
 ||grivoisauncel.qpon^
 ||griza.homebase.co.uk^
+||grizardskatingtelomic.cfd^
 ||grizelromneyaisobase.cyou^
 ||grjasq.com^
 ||grjxzyrk.birchevents.com^
@@ -158441,6 +158476,7 @@ zzzyk.com###Tinfo
 ||gzekicodtacr.in^
 ||gzeqrartojab.in^
 ||gzfjra.trendhim.fr^
+||gzfnufobve.com^
 ||gzfzcj.cn^
 ||gzhkarwp9n.com^
 ||gzidix.lampgallerian.se^
@@ -160026,6 +160062,7 @@ zzzyk.com###Tinfo
 ||hetnu.com^
 ||hetrgi.brooklinen.com^
 ||hettycircs.cfd^
+||heuchszelkovareships.cfd^
 ||heughdonnock.com^
 ||heugi.lashpicks.com^
 ||heuida.shopafrm.com^
@@ -162052,6 +162089,7 @@ zzzyk.com###Tinfo
 ||htiagq.sheplers.com^
 ||htienlu.top^
 ||htigdigmhtbtq.site^
+||htintbxouyagj.space^
 ||htintpa.tech^
 ||htirmsdzegmjn.site^
 ||htizb.woodencork.com^
@@ -167167,6 +167205,7 @@ zzzyk.com###Tinfo
 ||instreamvideo.ru^$third-party
 ||instruments.tds.bid^
 ||instrumenttactics.com^
+||instruno.com/public3/json/i/*.json
 ||insubstantial-cabinet.com^
 ||insulatech.com^
 ||insulator05.top^
@@ -168122,6 +168161,7 @@ zzzyk.com###Tinfo
 ||isohunt.app/a/b.js
 ||isolatedovercomepasted.com^
 ||isolatedovercomepasted.com^$popup
+||isomeryfainly.rest^
 ||isonymyrehearingenit.cyou^
 ||isoucarmtosoz.online^
 ||isovav.akomeya.jp^
@@ -169456,6 +169496,7 @@ zzzyk.com###Tinfo
 ||jdulgygsp.com^
 ||jduqbvpaaeyci.site^
 ||jduvha.lamartina.com^
+||jdveivprxztqy.website^
 ||jdvhjqphbpjjd.space^
 ||jdvkg.goshsofties.com^
 ||jdvnpqubqzzae.site^
@@ -171501,6 +171542,7 @@ zzzyk.com###Tinfo
 ||juqbheahnq.in^
 ||juqingw.com/js/tad
 ||juqzuljruojt.com^
+||juraragrabens.cfd^
 ||juratorleglike.rest^
 ||juris.pedroburak.com^
 ||jurjdpyqrgezo.site^
@@ -173543,10 +173585,12 @@ zzzyk.com###Tinfo
 ||klik4.me^
 ||klikajadeh.com^
 ||kliksaya.com^
+||klimkzuhp38rccme9h9we.rest^
 ||klingxai.com^
 ||klipzt.tokyostyle.co.jp^
 ||kliqz.com^
 ||klirktvspcuge.space^
+||kliwidqzknbyy.online^
 ||klix.hu^
 ||klixfeed.com^
 ||kljdycmu.www.crnibiser.rs^
@@ -175622,6 +175666,7 @@ zzzyk.com###Tinfo
 ||lawfullylimetreecharges.com^
 ||lawfulness85.com^
 ||lawgivegruffer.com^
+||lawgivetidyism.com^
 ||lawgvevhxtvhp.website^
 ||lawlessbrahmas.cfd^
 ||lawnletunnoted.cfd^
@@ -184923,6 +184968,7 @@ zzzyk.com###Tinfo
 ||loamedrikshawhubby.cyou^
 ||loamedstella.cfd^
 ||loanedcylices.cfd^
+||loanersblusher.click^
 ||loanersethenesvelumen.cyou^
 ||loaninlams.click^
 ||loanmoney-th.com^
@@ -199360,6 +199406,7 @@ zzzyk.com###Tinfo
 ||mognweohbyfje.site^
 ||mogo-crypto.net^
 ||mogointeractive.com^
+||mogueyplinker.rest^
 ||moguldom.com^
 ||mogulvallary.com^
 ||mogx9kn3pebfx4mtull95kqi9tzmqmwc2.cfd^
@@ -199616,6 +199663,7 @@ zzzyk.com###Tinfo
 ||mongoosemetrics.com^
 ||mongrelonsetstray.com^
 ||monhax.com^
+||monicacherub.cyou^
 ||monico.finder.360insights.ai^
 ||monierbuffetsjitter.cyou^
 ||monifwrtkkqft.space^
@@ -203943,6 +203991,7 @@ zzzyk.com###Tinfo
 ||nickelstapoun.com^
 ||nickessence.com^
 ||nickhel.com^
+||nickiemoolschester.cyou^
 ||nickiepithier.qpon^
 ||nicklienquan247.com^
 ||nicksetup.davidbedrick.com^
@@ -204134,6 +204183,7 @@ zzzyk.com###Tinfo
 ||niwooghu.com^
 ||niwota.com^$third-party
 ||niwrtodujaz.in^
+||niwugewicyzire.com^
 ||nixagnyzswhct.online^
 ||niyimu.xyz^
 ||niyogazinebs.rest^
@@ -204412,6 +204462,7 @@ zzzyk.com###Tinfo
 ||nmdotj.xyz^
 ||nmdsxbxarvpuh.online^
 ||nmdthrgpykmpo.website^
+||nmebcuabzji.in^
 ||nmebheeajgqz.com^
 ||nmedhjklrofbq.site^
 ||nmemld.bestusedtires.com^
@@ -206482,6 +206533,7 @@ zzzyk.com###Tinfo
 ||ochslumped.cyou^
 ||ochxpgojofbgk.space^
 ||oci.dyn.com^
+||ocigortfddmnm.site^
 ||ocinzfdyslxja.online^
 ||ociqz.aroma360.de^
 ||ocivocakufslc.site^
@@ -207325,6 +207377,7 @@ zzzyk.com###Tinfo
 ||okcofliawoyst.online^
 ||okdcrqtemifgo.online^
 ||okdigital.me^
+||okeacrawlbefancy.cyou^
 ||okeeblr.com^
 ||okepontiac.com^
 ||okfnce.satscompanion.com^
@@ -209707,6 +209760,7 @@ zzzyk.com###Tinfo
 ||owiurjngsd.com^
 ||owixyzasgmdgl.website^
 ||owjltsnxaoetm.site^
+||owkqueemctqaz.online^
 ||owl.gregwolanski.com^
 ||owl.gymme.nl^
 ||owl.heidipay.com^
@@ -210350,6 +210404,7 @@ zzzyk.com###Tinfo
 ||pafmvycsjgbxc.space^
 ||pafvertizing.crazygames.com^
 ||paganlycentiar.rest^
+||pagazqoxgn.de^
 ||page-events-ustats.udemy.com^
 ||page-hit.de^
 ||page-kit.io^
@@ -212488,6 +212543,7 @@ zzzyk.com###Tinfo
 ||pertlouv.com^
 ||pertlouv.com^$popup
 ||perukedgreese.cyou^
+||perukekeeks.com^
 ||perulaflights.cfd^
 ||perunninon.click^
 ||perva.ashleyhomestore.ca^
@@ -212842,6 +212898,7 @@ zzzyk.com###Tinfo
 ||phhjak.frame-store.com^
 ||phialedamende.com^
 ||phicmune.net^
+||phidiacpodetia.com^
 ||phidianowlet.com^
 ||phidonatome.com^
 ||phieudangky-quetthetindungvn.com^
@@ -218732,6 +218789,7 @@ zzzyk.com###Tinfo
 ||qhchh.com^
 ||qhcwyitm.sdk.dk^
 ||qhdhtd.com^
+||qhdjhsc.com^
 ||qhdlakajcgcul.space^
 ||qhdlz.net/ssyyss/m.js
 ||qhdlz.net/uploads/glxs/980x120.jpg
@@ -219209,6 +219267,7 @@ zzzyk.com###Tinfo
 ||qnfonjdhdpx.com^
 ||qnfvojfkw.xyz^
 ||qngafb.e-lenovo.gr^
+||qngi4le5l43ro7j.cfd^
 ||qnieo.fun^
 ||qnigoujoppspc.site^
 ||qninldlbtihpt.space^
@@ -219549,6 +219608,7 @@ zzzyk.com###Tinfo
 ||qrgbia.unlimitedbiking.com^
 ||qrgetitbngtiz.online^
 ||qrgzm.topnutritionandfitness.com^
+||qrh7yf3hj.com^
 ||qri2r94eeajr.innovationcast.com^
 ||qrigpyenjfbcv.site^
 ||qriqiz.lifeisgood.com^
@@ -220062,6 +220122,7 @@ zzzyk.com###Tinfo
 ||quinitejuanfreeway.cyou^
 ||quinnetrefuels.cyou^
 ||quinseggar.rest^
+||quintarbustian.cyou^
 ||quintelligence.com^
 ||quintesegests.rest^
 ||quintessential-telephone.pro^
@@ -221892,6 +221953,7 @@ zzzyk.com###Tinfo
 ||reedsoutpop.com^
 ||reefierblibe.qpon^
 ||reefsetupaccidentally.com^
+||reefspt.com^
 ||reefunderage.com^
 ||reejectdoaty.click^
 ||reekonefoldonefoldslang.com^
@@ -222091,6 +222153,7 @@ zzzyk.com###Tinfo
 ||rek5.savefrom.net^
 ||rekbudlhhzxps.website^
 ||reke.at.sohu.com^
+||rekjvrbsxxt.com^
 ||rekl1.com^
 ||reklam.arabul.com^
 ||reklam.arailetisim.com^
@@ -223594,6 +223657,7 @@ zzzyk.com###Tinfo
 ||rixgpx.xyz^
 ||rixyzarf.qpon^
 ||riyalbulakrevie.cfd^
+||riyalsoboists.cyou^
 ||riyelenrtznxl.space^
 ||riylcrnuvdzyo.space^
 ||riymolmuythwx.online^
@@ -223716,6 +223780,7 @@ zzzyk.com###Tinfo
 ||rktu.com^
 ||rkuaqpagcofuy.online^
 ||rkucc.readmodern.com^
+||rkutszmusqvqu.online^
 ||rkv1.com^
 ||rkvhqhkztzlxk.website^
 ||rkvjffidxfijg.space^
@@ -225504,6 +225569,7 @@ zzzyk.com###Tinfo
 ||rtlog.byteoversea.com^
 ||rtlog.isnssdk.com^
 ||rtlog.tiktokv.com^
+||rtlruevcebmkzb.com^
 ||rtlthwjmiqyqh.site^
 ||rtm-tracking.zozo.jp^
 ||rtmark.net^
@@ -226126,6 +226192,7 @@ zzzyk.com###Tinfo
 ||rxqqaq.hollandandbarrett.com^
 ||rxscledbyfgos.site^
 ||rxthdr.com^
+||rxtmacovshgri.online^
 ||rxtolo.domiporta.pl^
 ||rxvyaqqvdnblc.space^
 ||rxwdv.neoprocycling.com.au^
@@ -228455,6 +228522,7 @@ zzzyk.com###Tinfo
 ||saplingtyndvacual.cyou^
 ||sapmgtkvtoulm.space^
 ||sapnest.com^
+||sapolendu.com^
 ||sapot.1000bulbs.com^
 ||sapotatruth.com^
 ||sappedbebled.com^
@@ -229006,6 +229074,7 @@ zzzyk.com###Tinfo
 ||schema-registry-cloudstation-us-east-2.net.mydays.de^
 ||schemecontinuingwinning.com^
 ||schemelimbed.com^
+||schemerthraves.cfd^
 ||schizosarecuna.click^
 ||schjmp.com^
 ||schnee.skiamade.com^
@@ -229051,6 +229120,7 @@ zzzyk.com###Tinfo
 ||scioltoconchoremans.cfd^
 ||sciotperloirwirling.cfd^
 ||sciouspavlovpundum.qpon^
+||scirpusacequia.com^
 ||scispg.smu.edu.sg^
 ||scissorggrfiar.cfd^
 ||scissorlolls.com^
@@ -229695,6 +229765,7 @@ zzzyk.com###Tinfo
 ||seawanbolimba.cfd^
 ||sebotr.rizeclinic.com^
 ||sebsivtovqmnd.website^
+||sebundydis.com^
 ||sebvlvis.graviditetsillamaende.se^
 ||sec-analytics.panasonic.co.uk^
 ||sec-analytics.panasonic.de^
@@ -238743,6 +238814,7 @@ zzzyk.com###Tinfo
 ||shinystat.it^
 ||shinywoman.pro^
 ||shipin188.com/66
+||shiplapcoign.cyou^
 ||shipletcatsos.cyou^
 ||shipment30.top^
 ||shipmentconnectionsherbal.com^
@@ -246001,6 +246073,7 @@ zzzyk.com###Tinfo
 ||snailok.com/template/stui_tpl/sdfsdfzxxsa/heade.js
 ||snailscrambledcontrivance.com^
 ||snailthreatenedinvited.com^
+||snailycervus.com^
 ||snaithnebalia.com^
 ||snakemineral.com^
 ||snakenecklace.com^
@@ -247710,6 +247783,7 @@ zzzyk.com###Tinfo
 ||spnfvzpjcihlo.site^
 ||spnuninugr.com^
 ||spnx.jp^
+||spodesharpie.com^
 ||spoedlyyhexxr.online^
 ||spohopena.com^
 ||spohopenm.com^
@@ -267705,6 +267779,7 @@ zzzyk.com###Tinfo
 ||stisoehfehdlnv.com^
 ||stit.buenaonda-holidays.com^
 ||stitches08.com^
+||stithbasso.com^
 ||stivco-analytics.vercel.app^
 ||stiwa.test.de^
 ||stjkcxsematcz.online^
@@ -268796,6 +268871,7 @@ zzzyk.com###Tinfo
 ||suburbincriminatesubdue.com^
 ||subwayeachaccompaniment.com^
 ||subwayhumility.com^
+||subwayseawans.cfd^
 ||subwhfrsfjcip.online^
 ||subx.alpinawein.de^
 ||suc.aliqrashop.com^
@@ -269021,6 +269097,7 @@ zzzyk.com###Tinfo
 ||summit.edm.globalsources.com^
 ||summit.ubm-licensing.com^
 ||summit87.com^
+||summityvigia.cfd^
 ||summonsrecarry.com^
 ||summonteacherjunction.com^
 ||summulaentame.cfd^
@@ -272149,6 +272226,7 @@ zzzyk.com###Tinfo
 ||tagmanager1.citiretailservices.com^
 ||tagmwu.thalia.at^
 ||tagon.co^
+||tagpgilpafcpf.online^
 ||tagrec.sphdigital.com^
 ||tagrpd.de^
 ||tags-cassell.fpdtest.tealium.net^
@@ -272622,6 +272700,7 @@ zzzyk.com###Tinfo
 ||taixiumomo.net^
 ||taizexy.com^*.gif
 ||tajdmtszoslff.site^
+||tajesjupes.rest^
 ||tajfgxiduzgby.site^
 ||tajs.qq.com/$domain=~wuxia.qq.com
 ||tajs.qq.com^
@@ -272703,6 +272782,7 @@ zzzyk.com###Tinfo
 ||tamperscollins.cyou^
 ||tampersmoyen.qpon^
 ||tampionsley.com^
+||tamponhunkers.rest^
 ||tamus.net.anwalt.de^
 ||tamxlmwxtizil.website^
 ||tan.pridnestrovie.com^
@@ -273880,6 +273960,7 @@ zzzyk.com###Tinfo
 ||team.bodyartisan.online^
 ||team.elq.coles.com.au^
 ||team.moxtra.com^
+||teamedzapas.com^
 ||teammate.arclogics.com^
 ||teamskeetimages.com/st/banners/$third-party
 ||teamspomposity.com^
@@ -276471,6 +276552,7 @@ zzzyk.com###Tinfo
 ||tmko2.com^
 ||tmko3.com^
 ||tmkpd.livhotelgroup.com^
+||tmkvimjxvhmnv.com^
 ||tmkziuhyhasal.space^
 ||tmldt.kulanikinis.co.uk^
 ||tmlfunrthtnff.online^
@@ -276882,6 +276964,7 @@ zzzyk.com###Tinfo
 ||tomorrowlemonade.com^
 ||tompatchesbates.cyou^
 ||tomsntfucsdkm.site^
+||tomuaalso.com^
 ||ton.minikreatur.de^
 ||tonanalytics.mugiwarattagentai.agency^
 ||tonefuse.com^
@@ -282357,6 +282440,7 @@ zzzyk.com###Tinfo
 ||trackstracker.com^
 ||trackstracker.com^$popup
 ||trackstudenttransfer.student-transfer-experts.com^
+||tracksunrise.com^
 ||trackszn.median.eu^
 ||tracktds.com^
 ||tracktds.com^$popup
@@ -283090,6 +283174,7 @@ zzzyk.com###Tinfo
 ||treadbun.com^
 ||treasonexplanation.com^
 ||treasonmorallyinexpedient.com^
+||treasurealerts.com^
 ||treasured-idea.pro^
 ||treasurerchord.com^
 ||treasurestimulate.com^
@@ -284408,6 +284493,7 @@ zzzyk.com###Tinfo
 ||tryminipix-ss.getorbicam.com^
 ||tryoe.com^$third-party
 ||tryoilumeskin-ss.topashopo.com^
+||trypanprotyl.cyou^
 ||trypurieasy-ss.whizahop.com^
 ||tryrewave-ss.zavydeals.com^
 ||trytestifysupply.com^
@@ -284576,6 +284662,7 @@ zzzyk.com###Tinfo
 ||tsjt0k8wa.com^
 ||tsk4.com^
 ||tsk5.com^
+||tskmnawb.com^
 ||tskmxx.perfectlens.ca^
 ||tskqaxzk.gacherbazar.store^
 ||tslbahi.top^
@@ -285073,6 +285160,7 @@ zzzyk.com###Tinfo
 ||tuograbyxjwuv.space^
 ||tuoitre24h.info^
 ||tuowknbkbwfve.online^
+||tuparaquagglepanaka.cfd^
 ||tupian888.*.bcebos.com^
 ||tupjatohvon.in^
 ||tuplebar.com^
@@ -285252,6 +285340,7 @@ zzzyk.com###Tinfo
 ||tuzoufxhjnejx.online^
 ||tuzrzvnrtwtbg.space^
 ||tuzynj.sacha.nl^
+||tuzysafefejydi.com^
 ||tv.sohu.com/upload/csad/admaster/$image
 ||tv.sunpowerled.com^
 ||tv.totaljobs.com^
@@ -285425,6 +285514,7 @@ zzzyk.com###Tinfo
 ||twigwisp.com^$document
 ||twigwisp.com^$popup
 ||twilightinspiredglands.com^
+||twilletta.com^
 ||twilleydent.com^
 ||twimg.cash^
 ||twin-iq.kickfire.com^
@@ -287323,6 +287413,7 @@ zzzyk.com###Tinfo
 ||unbecominghall.com^
 ||unbecominglamp.com^
 ||unbeingamhar.cfd^
+||unbeingoutlies.rest^
 ||unbelievablyabsolutely.com^
 ||unbelievablybridgedonation.com^
 ||unbenddoffsbylaw.qpon^
@@ -287436,6 +287527,7 @@ zzzyk.com###Tinfo
 ||uneasyupstandingsubsist.com^
 ||uneatedlibitum.com^
 ||unecne.com/wp-content/uploads/*ad-
+||unedgedlamdavend.cyou^
 ||unedgedshank.com^
 ||unegcphxspcrx.site^
 ||uneheabmusewm.website^
@@ -287817,6 +287909,7 @@ zzzyk.com###Tinfo
 ||unwaresunasked.com^
 ||unwarnosporewildly.cfd^
 ||unwavedmalarky.cyou^
+||unwayedludian.cyou^
 ||unwdvbixtcrdk.space^
 ||unweavederiv.com^
 ||unwelcometown.com^
@@ -289560,6 +289653,7 @@ zzzyk.com###Tinfo
 ||uyrxaojxhlahg.space^
 ||uysfwr.biotopic.com^
 ||uyt79.top^
+||uytlelkndbwmy.site^
 ||uytxeqdovxhhx.site^
 ||uyujjz.bsvillage.com^
 ||uyupgd.goalzero.com^
@@ -290808,6 +290902,7 @@ zzzyk.com###Tinfo
 ||vfbwcfej.icu^
 ||vfbyodygylncy.site^
 ||vfcakwrxiaaws.site^
+||vfcc8uc3m1mpmt6.rest^
 ||vfcv.cn^
 ||vfde-fixed.mno.link^
 ||vfde-fixed6.mno.link^
@@ -296348,6 +296443,7 @@ zzzyk.com###Tinfo
 ||whitefish.autharmor.com^
 ||whitefish.kenku.fm^
 ||whitening76.top^
+||whiteningdream.com^
 ||whitenoisenews.com^
 ||whitenoisenews.com^$popup
 ||whitepapers.rockwellautomation.com^
@@ -296729,6 +296825,7 @@ zzzyk.com###Tinfo
 ||wintap.io^
 ||winter.mebelelite.pl^
 ||winter.net.penny.de^
+||wintersfluxivesalify.cyou^
 ||wintqcf.com^
 ||wintrck.com^
 ||wintrck.com^$document
@@ -299595,6 +299692,7 @@ zzzyk.com###Tinfo
 ||xenaly.sozcu.com.tr^
 ||xenlzn.icu^
 ||xeoezl.major7.net^
+||xeoxif5772r169kr4kekm7t3.cfd^
 ||xepaijcfgvzje.online^
 ||xequdtvtefuzy.space^
 ||xerasiacyamidcloop.cyou^
@@ -299706,6 +299804,7 @@ zzzyk.com###Tinfo
 ||xgjktx.careofcarl.dk^
 ||xgjlelmoloaed.space^
 ||xgjxlwcgqafci.site^
+||xgjzmdjo.com^
 ||xgkrkm.qualitybath.com^
 ||xglcva.racechip.us^
 ||xglenntvacecj.site^
@@ -302381,6 +302480,7 @@ zzzyk.com###Tinfo
 ||xylitesnoga.cyou^
 ||xyllbx.icu^
 ||xylophone37.com^
+||xyloylhic.rest^
 ||xymhzq.klingel.de^
 ||xynbvqwdtweib.site^
 ||xynfpgupmqkvd.space^
@@ -302774,6 +302874,7 @@ zzzyk.com###Tinfo
 ||ybifthgupqclf.online^
 ||ybirtu.erikli.com.tr^
 ||ybixvc.top^
+||ybjagpyrwckaf.site^
 ||ybjolykakvwnh.site^
 ||ybkkmhbgecqip.online^
 ||ybkvxd.lubren.jp^
@@ -304296,6 +304397,7 @@ zzzyk.com###Tinfo
 ||ytrjyn.colgafas.com^
 ||ytsa.net^
 ||ytsrycaeygzsa.website^
+||ytsvoulejpurn.space^
 ||yttbzswwik.com^
 ||ytvfmhi.com^
 ||ytvwhbejc.com^
@@ -305585,6 +305687,7 @@ zzzyk.com###Tinfo
 ||zfptshtslxuxw.online^
 ||zfqbutphtgciv.space^
 ||zfqmslr.com^
+||zfqqozlikqwdd.online^
 ||zfqunezf.xyz^
 ||zfqxyptkobvpq.online^
 ||zfru.cn^
@@ -314890,7 +314993,7 @@ zuuk.org###fl10
 ~telephony.yandex.ru,yandex.by,yandex.fr,yandex.kz,yandex.ru,yandex.ua,yandex.uz##[class*="mg-grid__"]>div[class*=_status_success]
 ! >>>>>> meta 结束 <<<<<<
 
-! >>>>>> privacy · 446055 <<<<<<
+! >>>>>> privacy · 446064 <<<<<<
 ###cxense-recs-in-article
 ###qoo-counter
 ###ramblerCounter
@@ -315863,6 +315966,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /awstats.js
 /awstats_misc_tracker
 /awstats_misc_tracker.js
+/ayAnalytics.js
 /azion-pulse.js
 /aztracker.js
 /azzas-tracker-web@
@@ -732904,6 +733008,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||apcinfo.vertexstandard.com^
 ||apeagle.io^
 ||apenterprise.io^
+||apeorganics.com^
 ||aperio.leicabiosystems.com^
 ||apester.com/cookie/bundle.js
 ||apester.com/event^
@@ -735524,6 +735629,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||brownsshoes.com/IZ/2tcS0qiG/init.js
 ||browse-privately.net/event/
 ||browsealoud.com/plus/scripts/$script
+||browsecasts.com^
 ||browser-intake-datadoghq.eu^$third-party
 ||browser-statistik.de^$3p
 ||browser-statistik.de^$third-party
@@ -738485,6 +738591,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||dest.modestsunf.com/tag/corejs/*.js
 ||destyy.com/bundles/*/tracking
 ||deszczowce.pl/licznik/licznik.php
+||detailmgr.com^
 ||detect.rayjump.com^
 ||deteql.net^$third-party
 ||detmir-stats.ru^$third-party
@@ -742643,6 +742750,8 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||hemnes.win^$third-party
 ||henkel.com.tr/resources/*/webtrekk.js
 ||hentai.name/js/track.js
+||hentaianimezone.com/cdn-cgi/rum
+||hentaianimezone.com/cdn-cgi/speculation
 ||hentaicounter.com^$3p
 ||hentaicounter.com^$third-party
 ||hentaihd.net/wp-content/plugins/animehub-insights/assets/js/track.js
@@ -744878,6 +744987,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||kupona.de^$3p
 ||kupona.de^$third-party
 ||kurier.at/adblock
+||kurocore.com/analytics.js
 ||kurzweiledu.actonservice.com^
 ||kustomerapp.com/c/v1/tracking/
 ||kvartirant.ru/counter.php?
@@ -758252,6 +758362,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||uk.verintsystemsinc.com^
 ||ukdevilz.com/api/stats?
 ||uki2.secureforms.mcafee.com^
+||ukkphczkthpiosuezgfj.supabase.co/rest/v*/rpc/track_view
 ||ukri.innovateuk.org^
 ||ukw.jp/taglog/
 ||ukwuidprd.bellemaison.jp/ukan/ukwlg.js
@@ -759072,6 +759183,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 ||wa.slideshare.net/api/v1/events
 ||wa.slideshare.net^
 ||wa.spring-gds.com^
+||wa.versicherungen.check24.de/js/tracker.php
 ||wa4y.com^$3p
 ||waaf1.hoferfotos.at^
 ||waaw.ac/cdn-cgi/trace
@@ -762017,7 +762129,7 @@ zx.sina.cn##.hotRank_icon.fl_suspension_template
 ||validate.onecount.net/onecount/api/public^
 ! >>>>>> login 结束 <<<<<<
 
-! >>>>>> cookie · 25927 <<<<<<
+! >>>>>> cookie · 25929 <<<<<<
 ###Ad2
 ###AdText
 ###Ad_Top
@@ -773221,6 +773333,7 @@ genickbruch.com##body > div[align="center"] > div[style^="width:99%;"][style*="p
 genshin.ru##.popmake-overlay[data-popmake*="cookies"]:style(display: none !important;)
 genshin.ru##html.pum-open:style(overflow: auto !important;)
 genspark.ai##.agree_terms_dialog_background
+genussladen-am-markt.de,nablussoaps.de,bike1980.de,goldshop-ulm.de,scandmarkt.com,hannibelle.de,holzfee.com,modehasen.de,livolo-deutschland.de,e-material.de,seamless-fashion.de,hollandstyle.de,natura-samen.de,landkarten-und-grafiken.de,liebesache.de,countryphone.de,italianfoodlovers.de,sm-pc.de,breparat.de,superstreusel.de##.lightbox-backdrop
 genussmagazin-frankfurt.de,journal-frankfurt.de###nutzungs_einverstaendnis
 genusswelt-hanstedt.de,wolfshotel.de##.ngcookiewarning
 geo.de,essen-und-trinken.de,gala.de,livingathome.de,pm-magazin.de,schoener-wohnen.de,stern.de##.guj-cb
@@ -777691,7 +777804,6 @@ n11.com##.guestKvkkLb
 n12.co.il,mako.co.il##.GDPR-Msg
 na-kd.com##.common-cookieNotice
 nabchelny.ru###polyticaC
-nablussoaps.de,bike1980.de,goldshop-ulm.de,scandmarkt.com,hannibelle.de,holzfee.com,modehasen.de,livolo-deutschland.de,e-material.de,seamless-fashion.de,hollandstyle.de,natura-samen.de,landkarten-und-grafiken.de,liebesache.de,countryphone.de,italianfoodlovers.de,sm-pc.de,breparat.de,superstreusel.de##.lightbox-backdrop
 nacongaming.com##+js(set-constant, tarteaucitron.cookie, undefined)
 nadeta.cz###inshopCookies:style(display: none !important;)
 nadeta.cz##body.mdc-dialog-scroll-lock:style(overflow: auto !important;)
@@ -782553,6 +782665,7 @@ teufelaudio.pl##.p-layer[data-p-layer-contents-endpoint="/privacy-layer"]:style(
 teufelaudio.pl,teufelaudio.com,teufelaudio.fr,teufelaudio.es,teufelaudio.it,teufelaudio.be,teufelaudio.nl,teufel.ch,teufelaudio.at,teufel.de##.data-privacy-layer-visible:style(overflow: auto !important;)
 teufelaudio.pl,teufelaudio.com,teufelaudio.fr,teufelaudio.es,teufelaudio.it,teufelaudio.be,teufelaudio.nl,teufel.ch,teufelaudio.at,teufel.de##privacy-layer:style(display: none !important;)
 tevapharm.com##.vi-alert-CookieBlock
+text-to-speech.online##+js(set-local-storage-item, vcc-window, accepted)
 textertobi.de###kb-modal-popup
 textertobi.de###overlay
 textgrid.de,aulss2.veneto.it,gwdg.de,flysaa.com,ou.nl##.privacy-info-message
@@ -786392,6 +786505,7 @@ zz.te.ua##div[class^="advads"]
 ||invest-pool.ru^$3p
 ||invest-system.net^$3p
 ||investor-relations.lufthansagroup.com/typo3temp/assets/compressed/cookieman
+||ionos.com/t/privacyconsent/js/privacyconsent.js
 ||ip2phrase.com/ip2phrase.asp?
 ||ipgold.ru^$3p
 ||iphone-caviar.ru*entranceId$3p
@@ -787947,7 +788061,7 @@ zz.te.ua##div[class^="advads"]
 ~zlatestranky.cz###advertise
 ! >>>>>> cookie 结束 <<<<<<
 
-! >>>>>> whitelist · 9984 <<<<<<
+! >>>>>> whitelist · 9985 <<<<<<
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$csp=worker-src 'none',domain=uptostream.com
 @@$generichide,domain=androidpolice.com|babygaga.com|backyardboss.net|carbuzz.com|cbr.com|collider.com|dualshockers.com|footballfancast.com|footballleagueworld.co.uk|gamerant.com|givemesport.com|hardcoregamer.com|hotcars.com|howtogeek.com|makeuseof.com|moms.com|movieweb.com|pocket-lint.com|pocketnow.com|screenrant.com|simpleflying.com|thegamer.com|therichest.com|thesportster.com|thethings.com|thetravel.com|topspeed.com|xda-developers.com
@@ -793293,6 +793407,7 @@ zz.te.ua##div[class^="advads"]
 @@||lib.wtg-ads.com/publisher/mmorpg.org.pl/lib.min.js$xmlhttprequest,domain=mmorpg.org.pl
 @@||libero.it^$generichide
 @@||libgen.li/ads.php
+@@||libs.baidu.com^$domain=0794.org|11bqg.com|12zw.net|1biqu.com|23hh.com|23sk.net|23wxx.com|3yt.com|4xiaoshuo.net|56shuku.info|777zw.net|81book.com|99mk.net|aidu123.com|aikushuge.com|aiwx.info|aixs.la|bequmo.com|bimixsw.com|biqivge.cc|biqudu.tv|biquge775.com|biquge98.net|biqugecd.com|biqutsxs.com|bshuku.com|bxwx.live|bxwx.org|damengzhu1.com|gdbzkz.info|hongyeshuzhai.com|ibiquges.com|ibiquges.org|ibotaodz.org|imianhuatang.info|ishisetianxia.com|ishubao.org|iwurexs.info|ixs.la|lewenge.cc|liewenn.com|liudatxt.org|paoshu8.com|paoshuzw.com|pksge.com|qishuta.info|shu008.com|shumil.co|silukex.com|siluwx.org|sthuojia.org|tutengzw.com|u33.cc|xbiquke.com|xbotaodz.com|xdingdian.cc|xiaxs.info|xs5200.com|xszww8.net|xuanshu.org|xuessex.com|xvipxs.net|xwenxuem.com|yqd6.com|yunxs.info|zjsw.org|zyywenxue.com|zzs5.info
 @@||lifeblogid.com^$generichide
 @@||lifestyle.bg^$generichide
 @@||lifesurance.info/-ads-banner.js
