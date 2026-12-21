@@ -14,10 +14,10 @@ raw：
 https://raw.githubusercontent.com/Sakyvo/lunatic-adb/main/lunatic-adb.txt
 ```
 
-ghfast 镜像：
+ghproxy 镜像：
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/Sakyvo/lunatic-adb/main/lunatic-adb.txt
+https://ghproxy.io/https://raw.githubusercontent.com/Sakyvo/lunatic-adb/main/lunatic-adb.txt
 ```
 
 ### lite
@@ -30,10 +30,10 @@ raw：
 https://raw.githubusercontent.com/Sakyvo/lunatic-adb/main/lunatic-adb-lite.txt
 ```
 
-ghfast 镜像：
+ghproxy 镜像：
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/Sakyvo/lunatic-adb/main/lunatic-adb-lite.txt
+https://ghproxy.io/https://raw.githubusercontent.com/Sakyvo/lunatic-adb/main/lunatic-adb-lite.txt
 ```
 
 ## 类别
